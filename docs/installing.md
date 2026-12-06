@@ -14,15 +14,17 @@ nav_order: 2
 
 Gesso needs the engine's **Geometry Processing** plugin. It is part of the engine, and Gesso enables it automatically, so there is nothing to do.
 
-## Installing in a project
+## Installing from Fab
 
-Gesso is installed as a project plugin.
+Gesso is distributed on Fab and installed into the engine from the Epic Games Launcher, like other Fab code plugins. Once installed, it can be enabled in any project on that engine version.
 
-1. Close the Unreal Editor.
-2. In your project's folder (the one holding the `.uproject` file), create a `Plugins` folder if there is none.
-3. Unzip the Gesso package into `Plugins`, so that you have `Plugins/Gesso/Gesso.uplugin`.
-4. Open the project. If the editor asks to build or enable the plugin, accept.
-5. Open **Edit > Plugins** and check that **Gesso** (category Editor) is enabled. It is marked as experimental.
+1. Add Gesso to your library on Fab, on the Fab website or in the launcher's Fab tab.
+2. Close the Unreal Editor. In the Epic Games Launcher, open the **Library** tab. Under **Fab Library**, find Gesso and choose **Install to Engine**, then pick **5.9**.
+3. Open your project and go to **Edit > Plugins**. Find **Gesso** (category Editor), tick **Enabled** if it is not already ticked, and restart the editor when asked. Gesso is marked as experimental.
+
+Enable it in each project you want to paint in.
+
+If you were given a test build as a ZIP instead, install it as a project plugin: with the editor closed, unzip it into a `Plugins` folder beside your project's `.uproject` file, so that you have `Plugins/Gesso/Gesso.uplugin`, then open the project and enable it as in step 3.
 
 When Gesso is loaded, a **Gesso** button appears in the Level Editor's main toolbar.
 
@@ -44,4 +46,4 @@ Keep `/Game/Gesso/M_Gesso_OutputORM` and its textures: every exported material i
 
 ## Removing Gesso
 
-Exported textures and material instances are ordinary assets that do not need the plugin. To remove Gesso, close the editor and delete `Plugins/Gesso`. Keep `/Game/Gesso/M_Gesso_OutputORM` and `/Game/Gesso/Textures` if you use exported materials. Your painting projects can only be opened again with Gesso installed.
+Exported textures and material instances are ordinary assets that do not need the plugin. To stop using Gesso in a project, untick it in **Edit > Plugins** and restart the editor. To remove it from the engine, open the launcher's **Library** tab and remove Gesso from the plugins installed on the 5.9 engine version (a test build from a ZIP is removed by deleting `Plugins/Gesso` with the editor closed). Keep `/Game/Gesso/M_Gesso_OutputORM` and `/Game/Gesso/Textures` if you use exported materials. Your painting projects can only be opened again with Gesso installed.

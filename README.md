@@ -20,7 +20,7 @@ What it does today:
 
 ## Roadmap
 
-The roadmap lives on the [Gesso roadmap board](https://github.com/orgs/DFTGames/projects), in four columns: **Now**, **Next**, **Later** and **Done**.
+The roadmap lives on the [Gesso roadmap board](https://github.com/orgs/DFTGames/projects/3), in four columns: **Now**, **Next**, **Later** and **Done**.
 
 ### Vote on what comes next
 

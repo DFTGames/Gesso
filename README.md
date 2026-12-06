@@ -22,6 +22,15 @@ What it does today:
 
 The roadmap lives on the [Gesso roadmap board](https://github.com/orgs/DFTGames/projects/3/views/2), in four columns: **Now**, **Next**, **Later** and **Done**.
 
+### Engines
+
+Gesso is made for Unreal Engine today, with versions for Unity and Godot planned. Each roadmap item is tagged with the versions it is for:
+
+- `Unreal Engine`, `Unity`, `Godot`: built or planned for that version.
+- `Shared`: meant for every version of Gesso. An item can carry `Shared` together with an engine tag while only that engine has it so far.
+
+The board has a view per engine, each also showing the shared items: [Unreal Engine](https://github.com/orgs/DFTGames/projects/3/views/3), [Unity](https://github.com/orgs/DFTGames/projects/3/views/4) and [Godot](https://github.com/orgs/DFTGames/projects/3/views/5).
+
 ### Vote on what comes next
 
 Every roadmap item is an issue with the `roadmap` label. **Vote by adding a 👍 reaction to the issue.** Please do not post "+1" comments; reactions are what we count.

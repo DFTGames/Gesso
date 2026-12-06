@@ -1,0 +1,122 @@
+---
+title: The brush
+nav_order: 7
+---
+
+# The brush
+
+The brush is live while a paint layer is selected, or while **Paint Mask** is ticked on any layer. Its settings appear under the layer panel. They are remembered when you leave the mode and across editor restarts, except Paint Mask, which always starts off.
+
+Brush settings are not undoable (Ctrl+Z undoes strokes and layer changes, not brush settings), with one exception: a turn or Flow change made with Ctrl + left drag is one undo step.
+
+## The indicator and the dab preview
+
+Over the mesh, the brush shows two circles: the outer one is the brush's size, the inner one its full-strength core. With an alpha, its outline is drawn beside the circles and turns with it.
+
+While the brush is live, the hover also shows the **exact dab a click would paint** (a dab is one stamp of the brush along a stroke), through the whole layer stack, with its blend modes and masks. The preview is never saved, exported or undone. It goes away when the cursor leaves the mesh or the viewport, and after a click until you move the cursor again. With Tessellation on and Height painting, the preview hides while the cursor moves and comes back a moment after it rests.
+
+> **Screenshot to add:** the brush hovering over a mesh with the Wear / Scratches alpha at an angle: the two circles, the alpha's outline, and the dab preview showing the scratches before the click.
+
+## Brush
+
+| Setting | What it does | Default |
+|---|---|---|
+| **Size** | The brush size, relative to the mesh. | 0.25 |
+| **Strength** | How strong the brush is, from 0 to 1. Overlapping dabs build up to this strength. | 1 |
+| **Falloff** | How hard the edge is, from 0 to 1: higher values give a harder edge and a larger inner circle. | 0.5 |
+| **Specify Radius** and **Radius** | In the section's advanced options: tick Specify Radius to set an exact radius in world units instead of Size. | Off |
+
+## Stroke
+
+| Setting | What it does | Default |
+|---|---|---|
+| **Flow** | How much each dab adds, from 0 to 1. Overlapping dabs build up to the brush strength. | 1 |
+| **Spacing** | The distance between dabs, as a fraction of the brush diameter, from 0.02 to 1. | 0.15 |
+
+## Channels
+
+Below the Mask section, the brush shows one section per channel that the active layer has switched on in its [channel strip](layers.html#the-channel-strip). Each has a **Source**:
+
+- **Flat** paints one value: a **Colour** for Base Colour and Emissive, a **Direction** for Normal, a **Value** for Roughness, Metallic, Height (from -1 to 1) and Ambient Occlusion.
+- **Texture** stamps a **Texture** along the stroke. The flat value is then used where the texture cannot be used. A Texture source with no texture picked is not painted, and the stroke says so.
+
+With no saved settings, the brush paints white Base Colour, a flat Normal, Roughness 0.5, Metallic 0, Height 0.5, Ambient Occlusion 1 and black Emissive.
+
+A flat Normal **Direction** is set relative to the view where the stroke starts: X points to the view's right, Y down the screen and Z out of the surface. The same value points the same way on every UV island, mirrored ones included.
+
+### Texture stamps
+
+A texture stamp on a paint layer with **Projection** set to **Planar** (the default):
+
+- is centred on the stroke's first dab, and upright as the texture looks from the view you click in (its top row at the top of the screen);
+- repeats once per brush width, and continues along the stroke without a seam;
+- is not turned by the alpha's **Angle** or by **Follow Stroke**.
+
+With **Projection** set to **UV**, the brush's textures are laid over the mesh's UVs instead, by the layer's Tiling and Offset, whatever the brush size (see [Layers](layers.html#paint-layers)).
+
+## Alpha
+
+An alpha is a greyscale shape that shapes the dab: white paints, black does not, and grey paints part way. It multiplies the falloff, for channel and mask strokes alike.
+
+| Setting | What it does |
+|---|---|
+| **Alpha** | **None** (the round dab, the default), **Library** (an alpha from Gesso's library) or **Texture** (any texture). |
+| **Library Id** | With Library: a thumbnail button that opens the library. Click a thumbnail to pick it. |
+| **Texture** and **Channel** | With Texture: the texture, and the channel read as the alpha (**Luminance**, **Red**, **Green**, **Blue** or **Alpha**). The texture's values are read as they are stored, without the sRGB decode. |
+| **Angle** | Turns the alpha, from -180 to 180 degrees, counter-clockwise on screen. At 0 the alpha is upright in the view, as the texture looks. |
+| **Follow Stroke** | Turns the alpha along the stroke's direction (from its second dab), with Angle added. |
+
+A texture alpha can be at most 2048 x 2048. A larger one is refused with a warning naming its size, and the previous alpha comes back.
+
+### The alpha library
+
+The library ships with Gesso: 34 alphas for the brush, in five groups, as in Substance 3D Painter.
+
+| Group | Alphas |
+|---|---|
+| **Basic shapes** | Soft Round, Hard Round, Square, Rounded Square, Triangle, Star, Ring, Line |
+| **Wear** | Scratches, Scratches Heavy, Scratches Directional, Chips, Chips Small, Edge Wear, Scuffs |
+| **Dirt and grime** | Grunge, Grunge Coarse, Stains, Drips, Leaks, Splatter, Spray, Dust |
+| **Natural** | Cracks, Rust Spots, Lichen, Pitting |
+| **Details** | Rivet, Screw Slotted, Screw Cross, Hex Bolt, Vent Slots, Panel Seam, Stitching |
+
+The **Details** alphas are made for the Height channel: paint Height with a positive value to raise a rivet or a bolt head, with a negative value to cut a seam or slots in.
+
+The library also holds ten tiling **grunges** and **patterns** for fill layers' Shapes (see [Fill layers](fill-layers.html#shapes)). They are not offered to the brush.
+
+The library's images are not added to your project: nothing appears in the Content Browser.
+
+> **Screenshot to add:** the brush's alpha picker open, showing the Basic shapes and Wear groups as thumbnails, with the current alpha highlighted.
+
+## Turning the brush and changing Flow with Ctrl + left drag
+
+As in Substance 3D Painter, hold Ctrl and drag with the left mouse button on the painted mesh:
+
+- **Up and down** turns the alpha, 1 degree per pixel (up is counter-clockwise on screen).
+- **Left and right** changes **Flow**, 0.005 per pixel.
+
+The drag locks to the first direction that moves 4 pixels. The outline and the preview turn live, nothing is painted, and the panel shows the new Angle and Flow. The change is one undo step ("Adjust Brush"). Ctrl + click elsewhere (on another actor or on empty space) still adds to or removes from the selection as usual.
+
+## Painting the mask
+
+With **Paint Mask** ticked, the brush paints the active layer's mask instead of its channels. The **Mask** section then sets:
+
+| Setting | What it does |
+|---|---|
+| **Mode** | **Paint** or **Erase**. |
+| **Source** | **Flat** or **Texture** (the texture's brightness is stamped). |
+| **Value** | 0 hides the layer, 1 shows it. Default 0. |
+| **Texture** | With a Texture source. |
+
+Source, Value and Texture are not used in Erase mode. What black, white and Erase do to the mask is explained in [Masks and generators](masks-and-generators.html#giving-a-layer-a-mask).
+
+## Where the paint lands
+
+- Paint lands only on surfaces the clicked viewport can see: parts of the mesh hidden behind other parts stay unpainted. With several viewports, the camera of the viewport you click in is used.
+- A click whose first hit is on another material slot paints nothing. Choose that slot in the **Slot** row to paint it.
+- Where the preview shows Nanite displacement, the brush lands on the displaced surface under the cursor, so you can paint the sides and tops of raised bumps. The stroke trails the cursor very slightly there.
+- Strokes cross UV seams without a visible line.
+
+## Shortcuts
+
+The brush keys, and how to rebind them, are in [Keyboard shortcuts](mode-and-panel.html#keyboard-shortcuts).

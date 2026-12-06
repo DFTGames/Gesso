@@ -18,6 +18,10 @@ What it does today:
 - Live Nanite displacement from the Height channel while you paint.
 - Export to standard textures and a material instance beside the painted mesh.
 
+## Manual
+
+The [Gesso manual](https://dftgames.github.io/Gesso/) covers installing, a first project from start to export, and every tool.
+
 ## Roadmap
 
 The roadmap lives on the [Gesso roadmap board](https://github.com/orgs/DFTGames/projects/3/views/2), in four columns: **Now**, **Next**, **Later** and **Done**.

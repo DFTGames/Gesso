@@ -1,0 +1,42 @@
+---
+title: Home
+nav_order: 1
+---
+
+# Gesso manual
+
+Gesso is an Unreal Engine editor plugin for painting layered PBR textures directly on meshes in the level viewport. You paint, fill and stack layers on a mesh where it stands in your level, and Gesso exports ordinary textures and a material instance into your project. Nothing at runtime depends on the plugin.
+
+## Who it is for
+
+Gesso is for texture artists and level artists who want to texture a mesh inside Unreal Engine, without a round trip to an external painting tool. If you know layer-based texturing tools such as Substance 3D Painter, many ideas will feel familiar: layers with masks, fill layers, smart masks driven by baked maps, alphas and grunges.
+
+## Status
+
+Gesso 0.1 is an early, **experimental** test build for **Unreal Engine 5.9 on Windows 64-bit**. Expect rough edges, and please [report what you find](known-limits.html#reporting-a-bug).
+
+Gesso is made for Unreal Engine today. Versions for Unity and Godot are planned: see the [roadmap](https://github.com/orgs/DFTGames/projects/3/views/2).
+
+## What Gesso does
+
+- Paint, fill, material and text layers, each with its own mask, blend modes and opacity, over seven channels: Base Colour, Normal, Roughness, Metallic, Height, Ambient Occlusion and Emissive.
+- A brush with alphas from a built-in library, any texture as an alpha or a stamp, and an exact preview of the next dab (one stamp of the brush) before you click.
+- Fill layers with texture tiling, texture bombing to hide repeats, Planar and Cylindrical projection, and Shapes from a library of tiling grunges and patterns.
+- Text placed on the mesh by clicking, flat or wrapped round a curved surface, and editable afterwards.
+- Baked Ambient Occlusion, Curvature, Edges and Thickness, driving generator masks such as edge wear and cavity dirt.
+- Live Nanite displacement from the Height channel while you paint.
+- Export to standard textures and a material instance beside the painted mesh.
+
+## Chapters
+
+1. [Installing and requirements](installing.html): what you need and how to add Gesso to a project.
+2. [Getting started](getting-started.html): your first project, from selecting a mesh to the first export.
+3. [The mode and its panel](mode-and-panel.html): Gesso Painting Mode, the layer panel, the brush settings and the mode's settings.
+4. [Texture sets, UV channel and displacement](texture-sets.html): material slots, the UV channel, resolution, backgrounds and Nanite displacement.
+5. [Layers](layers.html): paint, fill, material and text layers, masks, blend modes, opacity and the channel strip.
+6. [The brush](brush.html): size, falloff, flow, spacing, alphas, texture stamps, the dab preview and the shortcuts.
+7. [Fill layers](fill-layers.html): textures, tiling, texture UVs, bombing, projections, Shapes and the alpha and grunge library.
+8. [Text layers](text-layers.html): placing text, Flat and Wrap, and editing it in place.
+9. [Masks and generators](masks-and-generators.html): baked maps, the mask stack, Edge Wear, Cavity Dirt, Height Gradient and Show Mask.
+10. [Saving, applying and exporting](saving-and-exporting.html): projects, the exit dialog, applying and exporting.
+11. [Known limits and reporting bugs](known-limits.html): what Gesso 0.1 does not do yet, and how to tell us about problems.

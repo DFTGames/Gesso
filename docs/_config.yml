@@ -1,0 +1,22 @@
+title: Gesso manual
+description: The user manual for Gesso, an Unreal Engine editor plugin for painting layered PBR textures on meshes.
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+baseurl: "/Gesso"
+url: "https://dftgames.github.io"
+
+search_enabled: true
+heading_anchors: true
+
+aux_links:
+  "Gesso on GitHub":
+    - "https://github.com/DFTGames/Gesso"
+  "Roadmap":
+    - "https://github.com/orgs/DFTGames/projects/3/views/2"
+aux_links_new_tab: true
+
+back_to_top: true
+back_to_top_text: "Back to top"
+
+footer_content: "Gesso is made by DFT Games Studios."

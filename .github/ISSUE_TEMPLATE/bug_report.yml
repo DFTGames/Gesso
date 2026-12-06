@@ -1,0 +1,58 @@
+name: Bug report
+description: Something in Gesso does not work as it should.
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report a problem. Please search the existing issues first, in case it has already been reported.
+  - type: input
+    id: gesso-build
+    attributes:
+      label: Gesso build
+      description: The version and the date of the build you downloaded.
+      placeholder: "0.1, built 2026-12-06"
+    validations:
+      required: true
+  - type: input
+    id: engine
+    attributes:
+      label: Unreal Engine version
+      placeholder: "5.9.0"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, step by step, from opening the project.
+      placeholder: |
+        1. Select a mesh and open Gesso Painting Mode.
+        2. Add a fill layer.
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Screenshots or a short video help a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Editor log
+      description: If the editor crashed or showed an error, paste the relevant part of the log (Saved/Logs in your project).
+      render: text
+  - type: input
+    id: system
+    attributes:
+      label: GPU and Windows version
+      placeholder: "RTX 4070, Windows 11"

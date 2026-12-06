@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Suggest a feature
+    url: https://github.com/DFTGames/Gesso/discussions/categories/ideas
+    about: Post ideas in Discussions, where others can upvote them. Vote on planned features with a 👍 on their roadmap issue.
+  - name: Ask a question
+    url: https://github.com/DFTGames/Gesso/discussions/categories/q-a
+    about: Questions about using Gesso go to Discussions, under Q&A.

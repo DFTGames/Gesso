@@ -53,13 +53,13 @@ Edge Wear, Cavity Dirt and Height Gradient are generators: they follow the mesh,
 
 | Parameter | Effects | What it does |
 |---|---|---|
-| **Source** | Edge Wear | **Edges** (the default) gives thin, even lines along the edges; **Curvature** spreads over rounded bevels. |
+| **Source** | Edge Wear | **Curvature** (the default) follows rounded bevels that have vertices along them, but on a low-poly mesh it smears over the faces beside the edges; **Edges** gives clean, even lines along edges tighter than the texture set's **Edge Radius** (see Baked maps below), so raise Edge Radius for wider bevels. |
 | **Level** | Edge Wear, Cavity Dirt | Where the ramp from the source to the mask is centred: higher keeps less. |
 | **Softness** | Edge Wear, Cavity Dirt | How wide the ramp is: 0 is a hard step. |
 | **Curvature Weight** | Cavity Dirt | How much of the source is concave curvature rather than occlusion. |
 | **Axis** | Height Gradient | **X**, **Y** or **Z**, in the component's own space. |
 | **Start** and **End** | Height Gradient | Where the gradient is 0 and 1, as fractions of the texture set's bounds along the axis. With Start above End, it runs the other way. |
-| **Breakup**, **Breakup Scale** and **Breakup Seed** | Edge Wear, Cavity Dirt, Height Gradient | A noise fixed to the object that breaks the generator up: how far (0 leaves it clean), how large, and which noise. |
+| **Breakup**, **Breakup Scale** and **Breakup Seed** | Edge Wear, Cavity Dirt, Height Gradient | A noise fixed to the object that breaks the generator up: how far (0 leaves it clean), how large, and which noise. On Edge Wear and Cavity Dirt it varies the effect only where there is some, so it never adds wear or dirt to a flat, open surface. |
 
 While the maps are baking, Edge Wear and Cavity Dirt rows say "Waiting for the bake".
 
@@ -99,7 +99,7 @@ Expand **Bake Settings** to change how the maps are baked. Each change rebakes t
 | **Resolution** | The maps' size. | The texture set's, at most 2048 |
 | **AO Rays** | Occlusion rays per texel: more is smoother and slower. From 1 to 256. | 32 |
 | **AO Distance** | How far occlusion looks, as a fraction of the texture set's bounds diagonal. | 0.1 |
-| **Edge Radius** | How close to an edge a texel counts as on it, as a fraction of the bounds diagonal. | 0.01 |
+| **Edge Radius** | How close to an edge a texel counts as on it, as a fraction of the bounds diagonal. An edge rounded wider than this does not count as an edge. A part thinner than this, such as a card or a plate, reads as edge only along its rim, in a band about as wide as the part is thick; a wedge sharper than 30 degrees does not read as an edge, so use Curvature there. | 0.03 |
 | **Thickness Distance** | The thickness that reads as 1, as a fraction of the bounds diagonal. | 0.25 |
 
 ## Using the baked maps in your own materials

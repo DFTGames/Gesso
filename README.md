@@ -6,7 +6,7 @@ This repository holds Gesso's public roadmap, bug reports and discussions. It do
 
 ## Status
 
-Gesso 0.1 is an early, experimental test build for **Unreal Engine 5.9 on Windows 64-bit**. Expect rough edges, and please tell us about them.
+Gesso 0.1 is an early beta test build for **Unreal Engine 5.9 on Windows 64-bit**. Expect rough edges, and please tell us about them.
 
 What it does today:
 

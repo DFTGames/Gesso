@@ -13,7 +13,7 @@ Gesso is for texture artists and level artists who want to texture a mesh inside
 
 ## Status
 
-Gesso 0.1 is an early, **experimental** test build for **Unreal Engine 5.9 on Windows 64-bit**. Expect rough edges, and please [report what you find](known-limits.html#reporting-a-bug).
+Gesso 0.1 is an early **beta** test build for **Unreal Engine 5.9 on Windows 64-bit**. Expect rough edges, and please [report what you find](known-limits.html#reporting-a-bug).
 
 Gesso is made for Unreal Engine today. Versions for Unity and Godot are planned: see the [roadmap](https://github.com/orgs/DFTGames/projects/3/views/2).
 

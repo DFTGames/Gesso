@@ -20,7 +20,7 @@ Gesso is distributed on Fab and installed into the engine from the Epic Games La
 
 1. Add Gesso to your library on Fab, on the Fab website or in the launcher's Fab tab.
 2. Close the Unreal Editor. In the Epic Games Launcher, open the **Library** tab. Under **Fab Library**, find Gesso and choose **Install to Engine**, then pick **5.9**.
-3. Open your project and go to **Edit > Plugins**. Find **Gesso** (category Editor), tick **Enabled** if it is not already ticked, and restart the editor when asked. Gesso is marked as experimental.
+3. Open your project and go to **Edit > Plugins**. Find **Gesso** (category Editor), tick **Enabled** if it is not already ticked, and restart the editor when asked. Gesso is marked as Beta.
 
 Enable it in each project you want to paint in.
 

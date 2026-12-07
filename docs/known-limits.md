@@ -5,7 +5,7 @@ nav_order: 12
 
 # Known limits and reporting bugs
 
-Gesso 0.1 is an experimental build. This page lists what it does not do yet, or does in a way you might not expect.
+Gesso 0.1 is a beta build. This page lists what it does not do yet, or does in a way you might not expect.
 
 ## Platform
 

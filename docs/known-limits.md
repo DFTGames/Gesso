@@ -5,11 +5,11 @@ nav_order: 12
 
 # Known limits and reporting bugs
 
-Gesso 0.1 is a beta build. This page lists what it does not do yet, or does in a way you might not expect.
+This page lists what Gesso 1.0 does not do yet, or does in a way you might not expect.
 
 ## Platform
 
-- Gesso 0.1 runs on **Unreal Engine 5.9, Windows 64-bit** only.
+- Gesso 1.0 runs on **Unreal Engine 5.9 and 5.8, Windows 64-bit** only. It is developed and tested mainly on 5.9; the 5.8 version is built from the same code and has every feature.
 - It is tested in projects with Substrate on. Other renderer set-ups may work but have not been tested.
 - Do not open one project in two engine versions: assets saved by a newer engine cannot be read by an older one.
 
@@ -63,7 +63,7 @@ If something does not work as it should, [open a bug report](https://github.com/
 
 The most useful reports give:
 
-- the **Gesso build** (version and date) and the **Unreal Engine version**;
+- the **Gesso version** (shown for Gesso in **Edit > Plugins**) and the **Unreal Engine version**;
 - the **steps** that lead to the problem, from opening the project;
 - what you **expected** and what **happened instead**, with a screenshot or a short video;
 - the relevant part of the **editor log** if the editor crashed or showed an error. The log is in your project's `Saved/Logs` folder; Gesso's lines start with `LogGesso`;

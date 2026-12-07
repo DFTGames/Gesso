@@ -9,9 +9,9 @@ body:
   - type: input
     id: gesso-build
     attributes:
-      label: Gesso build
-      description: The version and the date of the build you downloaded.
-      placeholder: "0.1, built 2026-12-06"
+      label: Gesso version
+      description: The version shown for Gesso in Edit > Plugins.
+      placeholder: "1.0"
     validations:
       required: true
   - type: input

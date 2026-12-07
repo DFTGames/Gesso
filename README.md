@@ -6,7 +6,7 @@ This repository holds Gesso's public roadmap, bug reports and discussions. It do
 
 ## Status
 
-Gesso 0.1 is an early beta test build for **Unreal Engine 5.9 on Windows 64-bit**. Expect rough edges, and please tell us about them.
+Gesso 1.0 is the first release, for **Unreal Engine 5.9 and 5.8 on Windows 64-bit**. Please tell us about anything that goes wrong.
 
 What it does today:
 
@@ -48,7 +48,7 @@ Post new ideas in [Discussions, under Ideas](https://github.com/DFTGames/Gesso/d
 
 ## Report a bug
 
-[Open a bug report](https://github.com/DFTGames/Gesso/issues/new/choose) and fill in the form. The most useful reports name the Gesso build, the Unreal Engine version, and the steps that lead to the problem, with a screenshot or the editor log where it helps.
+[Open a bug report](https://github.com/DFTGames/Gesso/issues/new/choose) and fill in the form. The most useful reports name the Gesso version (shown in Edit > Plugins), the Unreal Engine version, and the steps that lead to the problem, with a screenshot or the editor log where it helps.
 
 ## Questions
 

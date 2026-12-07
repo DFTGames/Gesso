@@ -13,7 +13,7 @@ Gesso is for texture artists and level artists who want to texture a mesh inside
 
 ## Status
 
-Gesso 0.1 is an early **beta** test build for **Unreal Engine 5.9 on Windows 64-bit**. Expect rough edges, and please [report what you find](known-limits.html#reporting-a-bug).
+Gesso 1.0 is the first release, for **Unreal Engine 5.9 and 5.8 on Windows 64-bit**. Please [report anything that goes wrong](known-limits.html#reporting-a-bug).
 
 Gesso is made for Unreal Engine today. Versions for Unity and Godot are planned: see the [roadmap](https://github.com/orgs/DFTGames/projects/3/views/2).
 
@@ -39,4 +39,4 @@ Gesso is made for Unreal Engine today. Versions for Unity and Godot are planned:
 8. [Text layers](text-layers.html): placing text, Flat and Wrap, and editing it in place.
 9. [Masks and generators](masks-and-generators.html): baked maps, the mask stack, Edge Wear, Cavity Dirt, Height Gradient and Show Mask.
 10. [Saving, applying and exporting](saving-and-exporting.html): projects, the exit dialog, applying and exporting.
-11. [Known limits and reporting bugs](known-limits.html): what Gesso 0.1 does not do yet, and how to tell us about problems.
+11. [Known limits and reporting bugs](known-limits.html): what Gesso 1.0 does not do yet, and how to tell us about problems.

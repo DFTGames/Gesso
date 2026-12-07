@@ -70,21 +70,22 @@ A texture alpha can be at most 2048 x 2048. A larger one is refused with a warni
 
 ### The alpha library
 
-The library ships with Gesso: 34 alphas for the brush, in five groups, as in Substance 3D Painter.
+The library ships with Gesso: 54 alphas for the brush, in six groups, as in Substance 3D Painter. Some are drawn by Gesso; the rest come from ambientCG, whose images are public domain (CC0).
 
 | Group | Alphas |
 |---|---|
 | **Basic shapes** | Soft Round, Hard Round, Square, Rounded Square, Triangle, Star, Ring, Line |
 | **Wear** | Scratches, Scratches Heavy, Scratches Directional, Chips, Chips Small, Edge Wear, Scuffs |
-| **Dirt and grime** | Grunge, Grunge Coarse, Stains, Drips, Leaks, Splatter, Spray, Dust |
+| **Dirt and grime** | Grunge, Grunge Coarse, Stains, Drips, Leaks, Splatter, Spray, Dust, Leak 1 to 6, Leak Streaks 1 and 2, Rust Streak, Ring Stain 1 to 6, Smear |
 | **Natural** | Cracks, Rust Spots, Lichen, Pitting |
 | **Details** | Rivet, Screw Slotted, Screw Cross, Hex Bolt, Vent Slots, Panel Seam, Stitching |
+| **Height brushes** | Wrinkles 1 to 4 |
 
-The **Details** alphas are made for the Height channel: paint Height with a positive value to raise a rivet or a bolt head, with a negative value to cut a seam or slots in.
+The **Details** alphas are made for the Height channel: paint Height with a positive value to raise a rivet or a bolt head, with a negative value to cut a seam or slots in. The **Height brushes** are height stamps too: paint Height with them to press wrinkles into a surface.
 
-The library also holds ten tiling **grunges** and **patterns** for fill layers' Shapes (see [Fill layers](fill-layers.html#shapes)). They are not offered to the brush.
+The library also holds 27 tiling **grunges**, **surface imperfections** and **patterns** for fill layers' Shapes (see [Fill layers](fill-layers.html#shapes)). They are not offered to the brush.
 
-The library's images are not added to your project: nothing appears in the Content Browser.
+The library's images are not added to your project: nothing appears in the Content Browser. Where each public-domain image comes from is listed in `Alphas/LICENCES.md` in the plugin's folder.
 
 > **Screenshot to add:** the brush's alpha picker open, showing the Basic shapes and Wear groups as thumbnails, with the current alpha highlighted.
 

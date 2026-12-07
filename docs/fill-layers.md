@@ -124,17 +124,18 @@ Switching the Shape to None or Texture and back keeps the last library pick.
 
 The **Shape Image** picker lists the grunges first, then the brush alphas.
 
-- **Grunges** and **patterns** are seamless and made to tile, as in Substance 3D Painter. Use them under UV, or under Planar with **Repeat** on, to break up a whole surface: dirt, rust, dust, a weave.
+- **Grunges**, **surface imperfections** and **patterns** are seamless and made to tile, as in Substance 3D Painter. Use them under UV, or under Planar with **Repeat** on, to break up a whole surface: dirt, rust, dust, a weave.
 - **Alphas** are single shapes with an empty margin. Use them under Planar with **Repeat** off, as a decal: one star, one splatter, one rivet.
 
 | Group | Images |
 |---|---|
 | **Grunges** | Grunge, Grunge Coarse, Scratches, Scratches Directional, Dust, Rust |
+| **Surface imperfections** | Spots, Fingerprints 1 to 3, Scratches 1 to 5, Smear 1 and 2, Surface 1 to 6, from ambientCG (public domain, CC0) |
 | **Patterns** | Weave, Hex Grid, Perforation, Diamond Plate |
 
 The alpha groups are listed in [The brush](brush.html#the-alpha-library).
 
-> **Screenshot to add:** the Shape Image picker open on a fill layer, with the Grunges and Patterns groups at the top.
+> **Screenshot to add:** the Shape Image picker open on a fill layer, with the Grunges, Surface imperfections and Patterns groups at the top.
 
 ### Example: a logo on a door
 

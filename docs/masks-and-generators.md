@@ -53,7 +53,8 @@ Edge Wear, Cavity Dirt and Height Gradient are generators: they follow the mesh,
 
 | Parameter | Effects | What it does |
 |---|---|---|
-| **Source** | Edge Wear | **Curvature** (the default) follows rounded bevels that have vertices along them, but on a low-poly mesh it smears over the faces beside the edges; **Edges** gives clean, even lines along edges tighter than the texture set's **Edge Radius** (see Baked maps below), so raise Edge Radius for wider bevels. |
+| **Source** | Edge Wear | **Curvature** (the default) follows rounded bevels that have vertices along them, but on a low-poly mesh it smears over the faces beside the edges; **Edges** gives clean, even lines along edges rounded more tightly than the texture set's **Edge Radius**, so raise Edge Radius for wider bevels. |
+| **Edge Radius** | Edge Wear on Edges | Shown only while Source is Edges. The texture set's bake setting, the same as in Bake Settings (see Baked maps below): changing it here changes it for the whole texture set and rebakes the maps. Curvature is baked without it. |
 | **Level** | Edge Wear, Cavity Dirt | Where the ramp from the source to the mask is centred: higher keeps less. |
 | **Softness** | Edge Wear, Cavity Dirt | How wide the ramp is: 0 is a hard step. |
 | **Curvature Weight** | Cavity Dirt | How much of the source is concave curvature rather than occlusion. |
@@ -63,9 +64,31 @@ Edge Wear, Cavity Dirt and Height Gradient are generators: they follow the mesh,
 
 While the maps are baking, Edge Wear and Cavity Dirt rows say "Waiting for the bake".
 
+### Example: worn paint over bare metal
+
+A layer's mask decides where that layer covers the layers below, so wear that shows the metal under a coat of paint is two layers: the metal below, and the paint above it, its mask taking the paint off the edges.
+
+1. Click **+ Fill** and make the layer bare metal: Metallic 1, Roughness about 0.3, and a grey Base Colour.
+2. Click **+ Fill** again for the paint, which goes on top: Metallic 0 and the paint's colour and Roughness.
+3. With the paint layer selected, click **Add Mask Effect** and pick **Edge Wear** (it gives the layer a mask first). Edge Wear needs the baked maps: the first time, its row says "Waiting for the bake" until they are ready.
+4. Tick the Edge Wear row's **Invert**. The effect is white on the edges, so inverted it takes the paint off there and the metal shows through.
+5. Lower **Level** to wear more paint away, raise it to wear less; use **Softness** and **Breakup** to roughen the border.
+
+There are two other ways to get the same result: leave the effect as it is and tick **Invert Mask**, or put the metal on top instead, with an Edge Wear mask that is not inverted, so the metal shows only on the edges. Substance 3D Painter's edge wear generators work the same way: on a layer above the paint, as they are; on the paint itself, inverted.
+
+#### With a coat of primer
+
+Real paint often wears through to a primer before the metal. Add a primer layer between the two, with a mask of its own:
+
+1. Click **+ Fill**. The new layer goes on top of the stack, so press **Down** once to put it between the metal and the paint. Give it the primer's colour, for example a dull red or grey.
+2. Click **Add Mask Effect**, pick **Edge Wear** and tick its **Invert**, as for the paint.
+3. Set the primer's **Level** higher than the paint's, for example 0.65 against the paint's 0.5. Higher keeps less wear, so the primer is taken off only on the sharpest part of the edges, inside the band where the paint is gone.
+
+The edges then read paint, then a band of primer, then bare metal at the edge itself. To keep the bands nested, change only **Level** between the two Edge Wear effects: keep their **Source**, **Softness**, **Breakup**, **Breakup Scale** and **Breakup Seed** the same. If any of those differ, the metal can show in places where the paint has not worn away, with no primer between.
+
 ## Show Mask
 
-Tick **Show Mask** to see the selected layer's mask in grey in the viewport, white where the layer shows. A layer with no mask, or a disabled one, shows white. The view follows every change, including mask strokes as you paint them. The dab preview is not shown while Show Mask is on. Untick it to see the material again; the mode always starts with it off.
+Tick **Show Mask** to see the selected layer's mask in grey in the viewport, white where the layer shows. A layer with no mask, or a disabled one, shows white. The view follows every change, including mask strokes as you paint them. The dab preview is not shown while Show Mask is on. Untick it to see the material again; the mode always starts with it off, and so does every new project.
 
 > **Screenshot to add:** a mesh in the viewport with Show Mask on, showing an Edge Wear mask in grey.
 

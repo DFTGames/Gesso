@@ -5,7 +5,7 @@ nav_order: 7
 
 # The brush
 
-The brush is live while a paint layer is selected, or while **Paint Mask** is ticked on any layer. Its settings appear under the layer panel. They are remembered when you leave the mode and across editor restarts, except Paint Mask, which always starts off.
+The brush is live while a paint layer is selected, or while **Paint Mask** is ticked on any layer. Its settings appear under the layer panel. They are remembered when you leave the mode and across editor restarts, except Paint Mask, which is off whenever the mode starts. Opening an existing project keeps them as they are. A new project starts every brush setting at its default (see the tables below), with Paint Mask and Show Mask off; that includes the project Gesso creates when you start painting a mesh that has none, and Ctrl+Z there does not bring the last project's brush back.
 
 Brush settings are not undoable (Ctrl+Z undoes strokes and layer changes, not brush settings), with one exception: a turn or Flow change made with Ctrl + left drag is one undo step.
 

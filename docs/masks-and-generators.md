@@ -29,14 +29,14 @@ When the active layer has a mask, the **Mask** section under the Active layer se
 | **Invert Mask** | The layer shows where the mask is black instead of white. |
 | **Show Mask** | The viewport shows the mask instead of the material (see below). |
 | **Background** | The mask's value under every effect: 1 shows the layer, 0 hides it. |
-| **Add Mask Effect** | Adds an effect on top of the mask (and gives the layer a mask first, if it has none). |
+| **Add Mask Effect** | Adds an effect to the mask (and gives the layer a mask first, if it has none). A generator goes just below the Paint effect, so what you paint by hand stays on top of it; anything else goes on top of the stack. |
 
 Then the effect rows, top of the stack first. Each row has, on its first line, an **Enabled** toggle, the effect's name, and buttons to move it up, move it down and delete it; on its second line, a **blend mode**, an **opacity** and **Invert**. Click a row to show its parameters below the list.
 Clicking the Paint effect's row also turns Paint Mask on.
 
 A mask holds up to 16 effects, and at most one Paint effect. Every change to the stack is one undo step, including deleting the Paint effect (an undo brings its paint back).
 
-> **Screenshot to add:** the Mask section of a fill layer with three effects (Edge Wear on top, Cavity Dirt, Paint), the Edge Wear row selected, and its Source, Level, Softness and Breakup parameters below.
+> **Screenshot to add:** the Mask section of a fill layer with three effects (Paint on top, Cavity Dirt, Edge Wear), the Edge Wear row selected, and its Source, Level, Softness and Breakup parameters below.
 
 ## The effects
 
@@ -53,8 +53,8 @@ Edge Wear, Cavity Dirt and Height Gradient are generators: they follow the mesh,
 
 | Parameter | Effects | What it does |
 |---|---|---|
-| **Source** | Edge Wear | **Curvature** (the default) follows rounded bevels that have vertices along them, but on a low-poly mesh it smears over the faces beside the edges; **Edges** gives clean, even lines along edges rounded more tightly than the texture set's **Edge Radius**, so raise Edge Radius for wider bevels. |
-| **Edge Radius** | Edge Wear on Edges | Shown only while Source is Edges. The texture set's bake setting, the same as in Bake Settings (see Baked maps below): changing it here changes it for the whole texture set and rebakes the maps. Curvature is baked without it. |
+| **Source** | Edge Wear | **Curvature** (the default) reads how the surface bends within the texture set's **Edge Radius** of each point: a bevel rounded about as tightly as Edge Radius reads strongly, a wider one more faintly (lower **Level** for it), and a sharp edge as a band about Edge Radius wide, while flat faces stay clean. **Edges** gives crisp lines along edges rounded more tightly than Edge Radius, and misses wider bevels. |
+| **Edge Radius** | Edge Wear, and Cavity Dirt with a Curvature Weight above 0 | The texture set's bake setting, the same as in Bake Settings (see Baked maps below): changing it here changes it for the whole texture set and rebakes the maps. It sets how wide a band along a sharp edge reads as edge, and how far around each point Curvature looks. |
 | **Level** | Edge Wear, Cavity Dirt | Where the ramp from the source to the mask is centred: higher keeps less. |
 | **Softness** | Edge Wear, Cavity Dirt | How wide the ramp is: 0 is a hard step. |
 | **Curvature Weight** | Cavity Dirt | How much of the source is concave curvature rather than occlusion. |
@@ -122,7 +122,7 @@ Expand **Bake Settings** to change how the maps are baked. Each change rebakes t
 | **Resolution** | The maps' size. | The texture set's, at most 2048 |
 | **AO Rays** | Occlusion rays per texel: more is smoother and slower. From 1 to 256. | 32 |
 | **AO Distance** | How far occlusion looks, as a fraction of the texture set's bounds diagonal. | 0.1 |
-| **Edge Radius** | How close to an edge a texel counts as on it, as a fraction of the bounds diagonal. An edge rounded wider than this does not count as an edge. A part thinner than this, such as a card or a plate, reads as edge only along its rim, in a band about as wide as the part is thick; a wedge sharper than 30 degrees does not read as an edge, so use Curvature there. | 0.03 |
+| **Edge Radius** | How wide a band along a sharp edge reads as edge, and how far around each point Curvature looks, as a fraction of the bounds diagonal. The Edges map misses an edge rounded wider than this. On a low-poly curved surface Curvature reads the creases between its faces: raise Edge Radius towards the faces' width for a smoother reading. A part thinner than this, such as a card or a plate, reads as edge only along its rim, in a band about as wide as the part is thick; a wedge sharper than 30 degrees does not read as an edge, and Curvature reads it as flat too. | 0.03 |
 | **Thickness Distance** | The thickness that reads as 1, as a fraction of the bounds diagonal. | 0.25 |
 
 ## Using the baked maps in your own materials

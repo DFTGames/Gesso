@@ -49,7 +49,7 @@ When you leave a project that has unsaved paint, or paint changed since you last
 | **To this instance only** | Sets the painted material on this component only, as an override per painted slot. The level changes; the mesh asset does not. |
 | **To the mesh (every instance that does not override it)** | Sets the painted material in the mesh asset's slots, so every actor of the mesh without its own override shows it. |
 | **Don't apply** | Leaves without applying. |
-| **Save Project** | Saves the project. Always ticked when you apply, since every apply saves the project. Unticked with Don't apply, a saved project keeps its changes in memory, unsaved. A new project is thrown away ("The painting will be discarded."). |
+| **Save Project** | Saves the project. Always ticked when you apply, since every apply saves the project. Choosing Don't apply on a project that has never been saved unticks it, unless you have ticked it yourself in this dialog. Unticked with Don't apply, a saved project keeps its changes in memory, unsaved. A new project is thrown away ("The painting will be discarded."). |
 
 The dialog starts on the project's last choice (To this instance only for a new project). Click **Leave** (or press Enter) to go, or **Cancel** (or press Escape) to stay. When you leave by switching modes, there is no Cancel: closing the dialog with its X, or pressing Escape, keeps the project as it is, without applying or saving.
 

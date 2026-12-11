@@ -131,7 +131,7 @@ The **Shape Image** picker lists the grunges first, then the brush alphas.
 |---|---|
 | **Grunges** | Grunge, Grunge Coarse, Scratches, Scratches Directional, Dust, Rust |
 | **Surface imperfections** | Spots, Fingerprints 1 to 3, Scratches 1 to 5, Smear 1 and 2, Surface 1 to 6, from ambientCG (public domain, CC0) |
-| **Patterns** | Weave, Hex Grid, Perforation, Diamond Plate |
+| **Patterns** | Weave, Hex Grid, Perforation, Diamond Plate, Diamond Plate Crisscross (classic checker tread plate) |
 
 The alpha groups are listed in [The brush](brush.html#the-alpha-library).
 

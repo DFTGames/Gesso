@@ -85,6 +85,10 @@ Folded at first. Click its title to open it. It holds:
 | **Projects** | **Project Folder**: where new projects are created (`/Game/Gesso/Projects` by default). |
 | **Export** | **Export Folder** (empty by default, so exports go beside the mesh) and an **Export** button. |
 
+## Dialogs and pickers
+
+Gesso's dialogs (Leave Painting Project, Open Painting Project, Add Material Layer and Missing Source Materials) open in the upper third of the editor window, centred across it. The colour picker and the alpha and Shape Image pickers stay inside the editor window: near its bottom or right edge they open upwards or move so that they fit. (With the panel in a floating window of its own, the alpha pickers keep to the screen instead.)
+
 ## Keyboard shortcuts
 
 | Key | What it does |
@@ -93,6 +97,7 @@ Folded at first. Click its title to open it. It holds:
 | `}` and `{` (Shift+`]` and Shift+`[`) | Brush edge harder and softer (Falloff up and down). |
 | Ctrl + left drag on the mesh | Turn the brush (drag up and down) or change its Flow (drag left and right). On a text layer, turn the stamp. |
 | Shift + left drag on the mesh | Paint a straight line, in the direction of your first movement (see [Painting straight lines](brush.html#painting-straight-lines)). |
+| Shift + left click on the mesh | Paint a straight stroke from the last stroke's end to the click (see [Joining to the last stroke](brush.html#joining-to-the-last-stroke)). |
 | Shift+N | Add a fill layer (with the focus in the viewport). |
 | Ctrl+S | Save the painting project (while one is open), as **Save Project** does. The level is not saved then: **Save All** (Ctrl+Shift+S) saves both. With no project open, Ctrl+S saves the level as usual. Nothing is saved in the middle of a stroke. |
 | Escape | Cancel **Place on Surface**, wherever the keyboard focus is (outside a text field). |

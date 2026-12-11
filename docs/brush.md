@@ -36,16 +36,32 @@ While the brush is live, the hover also shows the **exact dab a click would pain
 
 ## Painting straight lines
 
-Hold **Shift** when you press, then drag: the stroke takes its direction from your first movement (the first 4 pixels), in any direction on screen, and then keeps to that straight line however your hand wanders. The line runs both ways from the press, and its dabs follow the surface under it, over curves and bumps alike.
+Hold **Shift** when you press, then drag: the stroke takes its direction from your first movement (the first 4 pixels, scaled with the display's DPI), in any direction on screen, and then keeps to that straight line however your hand wanders. The line runs both ways from the press, and its dabs follow the surface under it, over curves and bumps alike.
 
 - Only Shift at the press counts: letting it go during the drag keeps the line to the end, and pressing it mid-drag starts no line.
-- A Shift click without moving paints one dab, as a click does.
+- A Shift click without moving joins the last stroke's end to the click (see [Joining to the last stroke](#joining-to-the-last-stroke)).
 - With **Fixed Angle** ticked in the Stroke settings, every drag keeps to that angle from the start, Shift or not.
 - The mask brush follows the same rules. Ctrl + left drag still turns the brush and changes Flow (it starts no line), and a text layer's stamp, placed by a click, is not affected.
 
-Some standalone texturing tools also paint straight lines with Shift, joining the last stroke's end to the click; in Gesso the line follows the direction of your drag.
-
 ![A straight Shift + drag stroke painted diagonally across a cylinder, bending round its curve, with the brush circles at its end](images/brush-straight-line.png)
+
+### Joining to the last stroke
+
+Hold **Shift** and click, without dragging, to paint a straight stroke from where your last stroke ended to the point you click, as in standalone texturing tools. The join follows the surface as seen from the camera (the displaced surface too, with Tessellation on), keeps the brush's spacing, ends at the click and is a single undo step. A join shorter than half the spacing paints nothing.
+
+- **Chains.** Shift-click again to carry on from the point you last clicked, for example to draw an outline or a zigzag.
+- **Click or drag.** A Shift press counts as a click while the cursor stays within 4 pixels of it (scaled with the display's DPI); move further and it is a Shift drag, a straight line from the press, as above.
+- **Fixed Angle** does not apply to a join: it always goes straight to the click.
+- **After a camera move**, the join still starts from the same point on the mesh, as long as that point is on screen and not hidden behind the mesh.
+- **Undo** does not break the chain: a Shift click after undoing a stroke still joins from that stroke's end.
+
+A Shift click paints a single dab, as a plain click does, when there is nothing to join:
+
+- no stroke yet since the brush started (entering the mode or opening or starting a project restarts it, and so can selecting another layer);
+- the last stroke was on another layer, texture set or mesh, or painted the mask where this click paints channels (or the reverse);
+- the last stroke's end is now off screen or hidden.
+
+The mask brush joins the same way. With Ctrl held as well, the press turns the brush and changes Flow as usual (no join), and on a text layer a Shift click places the text, as a plain click does.
 
 ## Channels
 
@@ -84,11 +100,11 @@ A texture alpha can be at most 2048 x 2048. A larger one is refused with a warni
 
 ### The alpha library
 
-The library ships with Gesso: 74 alphas for the brush, in seven groups, as in standalone texturing tools. Most are drawn by Gesso; the rest come from ambientCG, whose images are public domain (CC0). Most images are 512 x 512; the larger hard surface stamps (vents, grilles, panel seams, the hatch, hinge, handle, weld bead and knurled patch) are 1024 x 1024.
+The library ships with Gesso: 84 alphas for the brush, in seven groups, as in standalone texturing tools. Most are drawn by Gesso; the rest come from ambientCG, whose images are public domain (CC0). Most images are 512 x 512; the larger hard surface stamps (vents, grilles, panel seams, the hatch, hinge, handle, weld bead and knurled patch) are 1024 x 1024.
 
 | Group | Alphas |
 |---|---|
-| **Basic shapes** | Soft Round, Hard Round, Square, Rounded Square, Triangle, Star, Ring, Line |
+| **Basic shapes** | Soft Round, Hard Round, Square, Rounded Square, Triangle, Star, Ring, Line, Shield, Seal, Heart, Hexagon, Diamond, Cross, Arrow, Chevron, Crescent, Starburst |
 | **Wear** | Scratches, Scratches Heavy, Scratches Directional, Chips, Chips Small, Edge Wear, Scuffs |
 | **Dirt and grime** | Grunge, Grunge Coarse, Stains, Drips, Leaks, Splatter, Spray, Dust, Leak 1 to 6, Leak Streaks 1 and 2, Rust Streak, Ring Stain 1 to 6, Smear |
 | **Natural** | Cracks, Rust Spots, Lichen, Pitting |
@@ -102,11 +118,11 @@ Rivet, Screw Slotted, Screw Cross, Hex Bolt, Vent Slots and Panel Seam used to b
 
 ![The alpha picker open on the Hard surface group, beside a metal panel with rivets, an access hatch, vent slots and a weld bead stamped into its Height](images/brush-hard-surface-stamps.png)
 
-The library also holds 27 tiling **grunges**, **surface imperfections** and **patterns** for fill layers' Shapes (see [Fill layers](fill-layers.html#shapes)). They are not offered to the brush.
+The library also holds 28 tiling **grunges**, **surface imperfections** and **patterns** for fill layers' Shapes (see [Fill layers](fill-layers.html#shapes)). They are not offered to the brush.
 
 The library's images are not added to your project: nothing appears in the Content Browser. Where each public-domain image comes from is listed in `Alphas/LICENCES.md` in the plugin's folder.
 
-![The brush's alpha picker open on the Basic shapes and Wear groups, with the current alpha, Scratches, highlighted](images/brush-alpha-picker.png)
+![The brush's alpha picker open on the Basic shapes group, its 18 thumbnails from Soft Round to Starburst, with the current alpha, Heart, highlighted, opened from the Library Id row](images/brush-alpha-picker.png)
 
 ## Turning the brush and changing Flow with Ctrl + left drag
 

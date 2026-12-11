@@ -23,7 +23,7 @@ Click the **Gesso** button in the Level Editor's main toolbar. You can also pick
 
 Gesso creates a project named after the mesh (for example `GessoP_SM_Crate`) and opens it. The project stays in memory until you save it.
 
-Each material slot gets a texture set. If a slot already has a material (other than the engine's default material), its texture set starts with a **material layer** showing that material, with an empty paint layer above it. The paint layer is selected, so the brush is live at once: move the cursor over the mesh and you see the brush.
+Each material slot gets a texture set. If a slot already has a material, its texture set starts with a **material layer** showing that material, with an empty paint layer above it. A slot with no material, or with one of the engine's placeholder materials (WorldGridMaterial, the checker the engine draws when a slot has none, or DefaultMaterial), starts with the empty paint layer only. The paint layer is selected, so the brush is live at once: move the cursor over the mesh and you see the brush.
 
 ![The Gesso panel right after New Project on a rock with one material: the project name, the Slot row, a paint layer selected above the rock's material layer, and the brush circles over the rock](images/getting-started-new-project.png)
 

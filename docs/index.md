@@ -20,7 +20,7 @@ Gesso is made for Unreal Engine today. Versions for Unity and Godot are planned:
 ## What Gesso does
 
 - Paint, fill, material and text layers, each with its own mask, blend modes and opacity, over seven channels: Base Colour, Normal, Roughness, Metallic, Height, Ambient Occlusion and Emissive.
-- A brush with alphas from a built-in library (hard surface height stamps included), any texture as an alpha or a stamp, straight lines with Shift or at a fixed angle, and an exact preview of the next dab (one stamp of the brush) before you click.
+- A brush with alphas from a built-in library (hard surface height stamps included), any texture as an alpha or a stamp, straight lines with Shift (dragged, or joined to the last stroke with a click) or at a fixed angle, and an exact preview of the next dab (one stamp of the brush) before you click.
 - Fill layers with texture tiling, texture bombing to hide repeats, Planar and Cylindrical projection, and Shapes from a library of tiling grunges and patterns.
 - Text placed on the mesh by clicking, flat or wrapped round a curved surface, and editable afterwards.
 - Baked Ambient Occlusion, Curvature, Edges and Thickness, driving generator masks such as edge wear and cavity dirt.

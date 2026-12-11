@@ -88,7 +88,7 @@ A material layer renders an Unreal Material or Material Instance onto the mesh, 
 
 The layer appears on top of the stack. It shows **waiting** until its shaders and textures are ready, then the material.
 
-When you start a **New Project** on a mesh whose slots already have materials, each texture set starts with a material layer of its slot's material, under the empty paint layer. Such a starting layer does not count as paint: if you leave without changing anything, Gesso asks nothing and leaves the slot's material alone. Once you change the texture set, it becomes a normal layer.
+When you start a **New Project** on a mesh whose slots already have materials, each texture set starts with a material layer of its slot's material, under the empty paint layer. A slot on one of the engine's placeholder materials (WorldGridMaterial or DefaultMaterial) gets no material layer; you can still add either with **+ Material** if you want it. Such a starting layer does not count as paint: if you leave without changing anything, Gesso asks nothing and leaves the slot's material alone. Once you change the texture set, it becomes a normal layer.
 
 ### Parameters
 

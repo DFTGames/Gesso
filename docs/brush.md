@@ -11,9 +11,9 @@ Brush settings are not undoable (Ctrl+Z undoes strokes and layer changes, not br
 
 ## The indicator and the dab preview
 
-Over the mesh, the brush shows two circles: the outer one is the brush's size, the inner one its full-strength core. With an alpha, its outline is drawn beside the circles and turns with it.
+Over the mesh, the brush shows two circles: the outer one is the brush's size, the inner one its full-strength core. With an image alpha there is no inner circle (the alpha's own greys set its edge), and the alpha's outline is drawn beside the outer circle and turns with it. The circles go when the cursor leaves the mesh, as the preview does.
 
-While the brush is live, the hover also shows the **exact dab a click would paint** (a dab is one stamp of the brush along a stroke), through the whole layer stack, with its blend modes and masks. The preview is never saved, exported or undone. It goes away when the cursor leaves the mesh or the viewport, and after a click until you move the cursor again. With Tessellation on and Height painting, the preview hides while the cursor moves and comes back a moment after it rests.
+While the brush is live, the hover also shows the **exact dab a click would paint** (a dab is one stamp of the brush along a stroke), through the whole layer stack, with its blend modes and masks. The preview is never saved, exported or undone. It goes away when the cursor leaves the mesh or the viewport, and after a click until you really move the cursor again: with the mouse still after a stroke, it stays away, so you can look at what you painted. With Tessellation on and Height painting, the preview hides while the cursor moves and comes back a moment after it rests.
 
 > **Screenshot to add:** the brush hovering over a mesh with the Wear / Scratches alpha at an angle: the two circles, the alpha's outline, and the dab preview showing the scratches before the click.
 
@@ -23,7 +23,7 @@ While the brush is live, the hover also shows the **exact dab a click would pain
 |---|---|---|
 | **Size** | The brush size, relative to the mesh. | 0.25 |
 | **Strength** | How strong the brush is, from 0 to 1. Overlapping dabs build up to this strength. | 1 |
-| **Falloff** | How hard the edge is, from 0 to 1: higher values give a harder edge and a larger inner circle. | 0.5 |
+| **Falloff** | How hard the edge of the round brush is, from 0 to 1: higher values give a harder edge and a larger inner circle. It applies only with Alpha **None**: while an image alpha is in effect the row is greyed (its tool tip says why), since the alpha's own greys are its falloff, as in Substance 3D Painter. | 0.5 |
 | **Specify Radius** and **Radius** | In the section's advanced options: tick Specify Radius to set an exact radius in world units instead of Size. | Off |
 
 ## Stroke
@@ -32,6 +32,20 @@ While the brush is live, the hover also shows the **exact dab a click would pain
 |---|---|---|
 | **Flow** | How much each dab adds, from 0 to 1. Overlapping dabs build up to the brush strength. | 1 |
 | **Spacing** | The distance between dabs, as a fraction of the brush diameter, from 0.02 to 1. | 0.15 |
+| **Fixed Angle** | A tick box and an angle (0 to 360 degrees) in one row. While ticked, every drag paints a straight line at that angle on screen, through the point you press: see [Straight lines](#painting-straight-lines). The angle is counter-clockwise from the screen's right, as the alpha's Angle turns: 0 runs across the screen, 90 up it. | Off, 0 |
+
+## Painting straight lines
+
+Hold **Shift** when you press, then drag: the stroke takes its direction from your first movement (the first 4 pixels), in any direction on screen, and then keeps to that straight line however your hand wanders. The line runs both ways from the press, and its dabs follow the surface under it, over curves and bumps alike.
+
+- Only Shift at the press counts: letting it go during the drag keeps the line to the end, and pressing it mid-drag starts no line.
+- A Shift click without moving paints one dab, as a click does.
+- With **Fixed Angle** ticked in the Stroke settings, every drag keeps to that angle from the start, Shift or not.
+- The mask brush follows the same rules. Ctrl + left drag still turns the brush and changes Flow (it starts no line), and a text layer's stamp, placed by a click, is not affected.
+
+Substance 3D Painter also paints straight lines with Shift, though there a Shift click joins the last stroke's end to the click.
+
+> **Screenshot to add:** a straight Shift + drag stroke painted diagonally across a curved panel, the line following the surface, with the brush circles at its end.
 
 ## Channels
 
@@ -56,7 +70,7 @@ With **Projection** set to **UV**, the brush's textures are laid over the mesh's
 
 ## Alpha
 
-An alpha is a greyscale shape that shapes the dab: white paints, black does not, and grey paints part way. It multiplies the falloff, for channel and mask strokes alike.
+An alpha is a greyscale shape that shapes the dab: white paints, black does not, and grey paints part way. Its greys are the dab's whole falloff (the brush's Falloff is not applied on top), for channel and mask strokes alike.
 
 | Setting | What it does |
 |---|---|
@@ -70,7 +84,7 @@ A texture alpha can be at most 2048 x 2048. A larger one is refused with a warni
 
 ### The alpha library
 
-The library ships with Gesso: 54 alphas for the brush, in six groups, as in Substance 3D Painter. Some are drawn by Gesso; the rest come from ambientCG, whose images are public domain (CC0).
+The library ships with Gesso: 74 alphas for the brush, in seven groups, as in Substance 3D Painter. Most are drawn by Gesso; the rest come from ambientCG, whose images are public domain (CC0). Most images are 512 x 512; the larger hard surface stamps (vents, grilles, panel seams, the hatch, hinge, handle, weld bead and knurled patch) are 1024 x 1024.
 
 | Group | Alphas |
 |---|---|
@@ -78,10 +92,15 @@ The library ships with Gesso: 54 alphas for the brush, in six groups, as in Subs
 | **Wear** | Scratches, Scratches Heavy, Scratches Directional, Chips, Chips Small, Edge Wear, Scuffs |
 | **Dirt and grime** | Grunge, Grunge Coarse, Stains, Drips, Leaks, Splatter, Spray, Dust, Leak 1 to 6, Leak Streaks 1 and 2, Rust Streak, Ring Stain 1 to 6, Smear |
 | **Natural** | Cracks, Rust Spots, Lichen, Pitting |
-| **Details** | Rivet, Screw Slotted, Screw Cross, Hex Bolt, Vent Slots, Panel Seam, Stitching |
+| **Details** | Stitching |
+| **Hard surface** | Rivet, Rivet Domed, Rivet Flat, Rivet Countersunk, Screw Slotted, Screw Cross, Screw Cross PZ, Screw Star, Screw Hex Socket, Hex Bolt, Bolt With Washer, Hex Nut, Washer, Vent Slots, Louvres, Round Grille, Honeycomb Vent, Perforated Hole, Panel Seam, Panel Corner Seam, Access Hatch, Hinge, Recessed Handle, Weld Bead, Knurled Patch, Cap |
 | **Height brushes** | Wrinkles 1 to 4 |
 
-The **Details** alphas are made for the Height channel: paint Height with a positive value to raise a rivet or a bolt head, with a negative value to cut a seam or slots in. The **Height brushes** are height stamps too: paint Height with them to press wrinkles into a surface.
+The **Hard surface** alphas are height profiles (white is high), made for the Height channel: paint Height with a positive value to raise a rivet, a bolt head or a weld bead, with a negative value to engrave a seam, a hatch outline or vent slots. The **Height brushes** are height stamps too: paint Height with them to press wrinkles into a surface. The **Leak** and **Leak Streaks** alphas are single drips (a stain with one run of liquid from it, or a few thin runs), for a leak stamped below a rivet or a seam.
+
+Rivet, Screw Slotted, Screw Cross, Hex Bolt, Vent Slots and Panel Seam used to be in Details. A brush or a fill Shape saved with one of them still finds it in Hard surface.
+
+> **Screenshot to add:** the alpha picker open on the Hard surface group, and a metal panel beside it with rivets, a hatch outline, a vent and a weld bead stamped into its Height.
 
 The library also holds 27 tiling **grunges**, **surface imperfections** and **patterns** for fill layers' Shapes (see [Fill layers](fill-layers.html#shapes)). They are not offered to the brush.
 

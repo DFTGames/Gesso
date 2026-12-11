@@ -20,18 +20,18 @@ Every new layer goes on top of the stack and becomes the active layer.
 
 ## Managing layers
 
-- **Select** a layer by clicking its row. Strokes, fills and settings apply to the active layer, which is highlighted.
+- **Select** a layer by clicking its row. Strokes, fills and settings apply to the active layer, which is highlighted. Selecting is not a change: it is not an undo step and does not mark the project unsaved, as in Substance 3D Painter.
 - **Rename** a layer by double-clicking its name, typing, and pressing Enter (or clicking elsewhere). Escape keeps the old name.
 - **Show or hide** a layer with the eye at the start of its row. A hidden layer adds nothing to the result or the export.
 - **Duplicate** copies the active layer, paint and mask included, just above it.
 - **Delete** deletes the active layer. The last layer of a texture set cannot be deleted.
 - **Up** and **Down** move the active layer one place.
 
-Each of these is one undo step (Ctrl+Z, Ctrl+Y).
+Each of these, selection aside, is one undo step (Ctrl+Z, Ctrl+Y).
 
 ### What the rows show
 
-- A fill layer reads **(fill)** after its name, and a material layer **(material)**. A text layer shows a text icon.
+- Every row ends with the layer's kind: **(paint)**, **(fill)**, **(material)** or **(text)**.
 - A material layer shows its state in brackets when it is not simply rendered: **waiting** (for its shaders or textures), **error**, **missing**, **refused** or **emissive clamped**.
 - **M** means the layer has a mask; **M (off)** that the mask is disabled; **M (inverted)** that it is inverted.
 - Fill and text layers show a line under the name when something does not work as set, for example "Base Colour: it has been deleted; it fills with its flat value.", or a note in the subdued text colour when they do something you might not expect.

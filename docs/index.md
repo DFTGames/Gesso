@@ -20,7 +20,7 @@ Gesso is made for Unreal Engine today. Versions for Unity and Godot are planned:
 ## What Gesso does
 
 - Paint, fill, material and text layers, each with its own mask, blend modes and opacity, over seven channels: Base Colour, Normal, Roughness, Metallic, Height, Ambient Occlusion and Emissive.
-- A brush with alphas from a built-in library, any texture as an alpha or a stamp, and an exact preview of the next dab (one stamp of the brush) before you click.
+- A brush with alphas from a built-in library (hard surface height stamps included), any texture as an alpha or a stamp, straight lines with Shift or at a fixed angle, and an exact preview of the next dab (one stamp of the brush) before you click.
 - Fill layers with texture tiling, texture bombing to hide repeats, Planar and Cylindrical projection, and Shapes from a library of tiling grunges and patterns.
 - Text placed on the mesh by clicking, flat or wrapped round a curved surface, and editable afterwards.
 - Baked Ambient Occlusion, Curvature, Edges and Thickness, driving generator masks such as edge wear and cavity dirt.
@@ -34,7 +34,7 @@ Gesso is made for Unreal Engine today. Versions for Unity and Godot are planned:
 3. [The mode and its panel](mode-and-panel.html): Gesso Painting Mode, the layer panel, the brush settings and the mode's settings.
 4. [Texture sets, UV channel and displacement](texture-sets.html): material slots, the UV channel, resolution, backgrounds and Nanite displacement.
 5. [Layers](layers.html): paint, fill, material and text layers, masks, blend modes, opacity and the channel strip.
-6. [The brush](brush.html): size, falloff, flow, spacing, alphas, texture stamps, the dab preview and the shortcuts.
+6. [The brush](brush.html): size, falloff, flow, spacing, straight lines, alphas, texture stamps, the dab preview and the shortcuts.
 7. [Fill layers](fill-layers.html): textures, tiling, texture UVs, bombing, projections, Shapes and the alpha and grunge library.
 8. [Text layers](text-layers.html): placing text, Flat and Wrap, and editing it in place.
 9. [Masks and generators](masks-and-generators.html): baked maps, the mask stack, Edge Wear, Cavity Dirt, Height Gradient and Show Mask.

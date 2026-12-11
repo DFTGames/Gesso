@@ -53,7 +53,7 @@ Edge Wear, Cavity Dirt and Height Gradient are generators: they follow the mesh,
 
 | Parameter | Effects | What it does |
 |---|---|---|
-| **Source** | Edge Wear | **Curvature** (the default) reads how the surface bends within the texture set's **Edge Radius** of each point: a bevel rounded about as tightly as Edge Radius reads strongly, a wider one more faintly (lower **Level** for it), and a sharp edge as a band about Edge Radius wide, while flat faces stay clean. **Edges** gives crisp lines along edges rounded more tightly than Edge Radius, and misses wider bevels. |
+| **Source** | Edge Wear | **Curvature** (the default) reads how the surface bends within the texture set's **Edge Radius** of each point: a bevel rounded about as tightly as Edge Radius reads strongly, a wider one more faintly (lower **Level** for it), and a sharp edge as a band about Edge Radius wide, while flat faces stay clean. **Edges** gives one even band along each edge or bevel rounded more tightly than Edge Radius, fading onto the faces, and misses wider bevels. |
 | **Edge Radius** | Edge Wear, and Cavity Dirt with a Curvature Weight above 0 | The texture set's bake setting, the same as in Bake Settings (see Baked maps below): changing it here changes it for the whole texture set and rebakes the maps. It sets how wide a band along a sharp edge reads as edge, and how far around each point Curvature looks. |
 | **Level** | Edge Wear, Cavity Dirt | Where the ramp from the source to the mask is centred: higher keeps less. |
 | **Softness** | Edge Wear, Cavity Dirt | How wide the ramp is: 0 is a hard step. |
@@ -111,7 +111,7 @@ The **Baked Maps** row in the Texture set section shows the state:
 
 Baked maps are cached on your computer, so reopening a project, even after an editor restart, shows them at once. They are not stored in the project, which stays small.
 
-A bake of a dense mesh takes a while: about 14 seconds at 2048 for a 1.3 million triangle mesh on a fast GPU. On such a mesh the viewport also pauses for about half a second when a bake starts.
+A bake of a dense mesh takes a while: about 17 seconds at 2048 for a 1.3 million triangle mesh on a fast GPU. On such a mesh the viewport also pauses for about half a second when a bake starts.
 
 ### Bake Settings
 
@@ -122,7 +122,7 @@ Expand **Bake Settings** to change how the maps are baked. Each change rebakes t
 | **Resolution** | The maps' size. | The texture set's, at most 2048 |
 | **AO Rays** | Occlusion rays per texel: more is smoother and slower. From 1 to 256. | 32 |
 | **AO Distance** | How far occlusion looks, as a fraction of the texture set's bounds diagonal. | 0.1 |
-| **Edge Radius** | How wide a band along a sharp edge reads as edge, and how far around each point Curvature looks, as a fraction of the bounds diagonal. The Edges map misses an edge rounded wider than this. On a low-poly curved surface Curvature reads the creases between its faces: raise Edge Radius towards the faces' width for a smoother reading. A part thinner than this, such as a card or a plate, reads as edge only along its rim, in a band about as wide as the part is thick; a wedge sharper than 30 degrees does not read as an edge, and Curvature reads it as flat too. | 0.03 |
+| **Edge Radius** | How wide a band along a sharp edge reads as edge, and how far around each point Curvature looks, as a fraction of the bounds diagonal. The Edges map reads a bevel narrower than this as one even band, and misses an edge rounded wider than this. On a low-poly curved surface Curvature reads the creases between its faces: raise Edge Radius towards the faces' width for a smoother reading. A part thinner than this, such as a card or a plate, reads as edge only along its rim, in a band about as wide as the part is thick; a wedge sharper than 30 degrees does not read as an edge, and Curvature reads it as flat too. | 0.03 |
 | **Thickness Distance** | The thickness that reads as 1, as a fraction of the bounds diagonal. | 0.25 |
 
 ## Using the baked maps in your own materials

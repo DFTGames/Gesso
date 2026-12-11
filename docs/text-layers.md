@@ -9,7 +9,7 @@ A text layer puts text on the mesh: a serial number stamped on a plate, a label 
 
 ## Adding and placing text
 
-1. Click **+ Text**. A layer named "Text 1" appears on top of the stack, with a text icon in its row and the note "Click on the mesh to place the text." Nothing shows on the mesh yet.
+1. Click **+ Text**. A layer named "Text 1" appears on top of the stack, with **(text)** at the end of its row and the note "Click on the mesh to place the text." Nothing shows on the mesh yet.
 2. Type your text in the **Text** box and press Enter.
 3. Move the cursor over the mesh. The brush is now a rectangle hugging the text, with the exact text shown where a click would put it, upright as seen.
 4. Adjust the stamp before you click:

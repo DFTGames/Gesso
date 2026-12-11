@@ -74,16 +74,16 @@ By default a fill lays its textures over the mesh's UVs. **Projection** offers t
 
 ### Placing the projection
 
-Under Planar and Cylindrical, the projection is placed with the engine's transform gizmo, which appears when the layer is selected. Drag its arrows, rings and scale handles: the projection follows live, and each drag is one undo step. The panel's fields follow the gizmo.
+Under Planar and Cylindrical, the projection is placed with the engine's transform gizmo, which appears when the layer is selected. As with the engine's own gizmo, the viewport's transform buttons or W, E and R switch it between its arrows (move), rings (rotate) and scale handles. Drag them: the projection follows live, and each drag is one undo step. The panel's fields follow the gizmo. While the projection's gizmo shows, the selected actor's own gizmo is hidden.
 
 **Place on Surface** is faster:
 
 1. Click **Place on Surface**.
 2. Click the mesh. The projection moves there, facing the surface and upright as seen.
 
-To cancel, press Escape, click off the mesh, or click the button again. While placing, the brush does not paint.
+To cancel, press Escape, click off the mesh, or click the button again. Escape cancels wherever the keyboard focus is (a text field you are typing in takes it first, to put its text back) and does nothing else, so it does not clear the level's selection. While placing, the brush does not paint.
 
-For Cylindrical, Place on Surface lays the axis along the view's up. A horizontal pipe clicked from an ordinary view therefore gets a vertical axis: turn the view, or the gizmo, to lay the axis along the pipe.
+For Cylindrical, Place on Surface lays the axis along the view's up, and centres the image on the point you click: with an **Angle** below 360, the band reaches equally far round both sides of the click, whatever Angle you set then or later. A horizontal pipe clicked from an ordinary view therefore gets a vertical axis: turn the view, or the gizmo, to lay the axis along the pipe.
 
 > **Screenshot to add:** a Planar fill with a logo Shape on a curved panel, the layer selected, showing the transform gizmo and the panel's Position, Rotation and Size fields.
 
@@ -98,7 +98,7 @@ Position, Size, Radius, Height and Depth are in the mesh's own units, so the pro
 | **Size** | Planar | The projected rectangle's width and height. | 100 x 100 |
 | **Radius** | Cylindrical | The cylinder's radius. Match it to the mesh's radius, or the image stretches or squashes round it. | 50 |
 | **Height** | Cylindrical | The image's length along the axis. | 100 |
-| **Angle** | Cylindrical | How far round the cylinder the image reaches, from 1 to 360 degrees. | 360 |
+| **Angle** | Cylindrical | How far round the cylinder the image reaches, from 1 to 360 degrees, centred on the frame's X (the point clicked with Place on Surface). | 360 |
 | **Repeat** | Both | Off: nothing shows outside the image, as a decal. On: the image repeats; on a cylinder, along the axis only. | Off |
 | **Depth** | Both | How far the projection reaches along its axis, centred on the frame. Beyond it the layer is transparent. | 100 |
 | **Back-face Culling** | Both | Leaves out faces turned away from the projection, so it does not show through to the far side. | On |

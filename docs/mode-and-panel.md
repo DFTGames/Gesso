@@ -9,7 +9,7 @@ This chapter is a map of Gesso Painting Mode: when the brush is live, what each 
 
 ## Entering and leaving the mode
 
-All painting happens in **Gesso Painting Mode**. To enter it, click the **Gesso** button in the Level Editor's main toolbar ("Open or close Gesso Painting Mode."), or pick **Gesso Painting Mode** from the editor's mode selector. Click the button again, or switch to another mode, to leave.
+All painting happens in **Gesso Painting Mode**. To enter it, click the **Gesso** button in the Level Editor's main toolbar ("Open or close Gesso Painting Mode."), or pick **Gesso Painting** from the editor's mode selector (the toolbar then reads "Gesso Painting Mode"). Click the button again, or switch to another mode, to leave.
 
 Leaving the mode while a project has unsaved paint, or paint changed since you last applied it, opens the exit dialog (see [Saving, applying and exporting](saving-and-exporting.html#leaving-a-project-the-exit-dialog)).
 
@@ -20,19 +20,20 @@ The **selected layer** decides whether the brush is live. There is no Paint butt
 - With a **paint layer** selected, the brush paints its channels.
 - With **Paint Mask** ticked, on any layer, the brush paints that layer's mask.
 - With a **text layer** selected, the brush becomes a rectangular stamp that places the text.
-- With a **fill** or **material layer** selected (and Paint Mask unticked), there is no brush, and the viewport selects and moves actors as usual.
+- With a **fill** or **material layer** selected (and Paint Mask unticked), there is no brush, and the viewport works as in the Selection mode: click or marquee-drag to select actors, and move, rotate and scale them with the transform gizmo, the viewport's transform buttons or W, E and R. While a Planar or Cylindrical fill's projection gizmo shows, the actor's gizmo is hidden (see [Placing the projection](fill-layers.html#placing-the-projection)).
 
 While the brush is live:
 
 - Clicking a light or another non-paintable actor selects it, and painting carries on.
 - Clicking another paintable mesh offers to leave the open project. The offer is the exit dialog, with a Cancel button.
 - Clicking empty space keeps the project and the brush.
+- The left mouse button belongs to the brush, so there is no actor gizmo and no marquee selection. W, E and R still switch the transform tool.
 
 Gesso paints one static mesh component at a time. Instanced and spline mesh components cannot be painted, and a mesh that is still compiling must finish first. When a selection cannot be painted, Gesso says why.
 
 ## The panel, top to bottom
 
-The mode's panel holds, from top to bottom: the layer panel, the brush settings (while the brush is live), and a folded **Settings** area.
+The mode's panel holds, from top to bottom: the layer panel, the brush settings (while the brush is live), and a folded **Settings** area. When the Mode Toolbox is narrow, the layer panel keeps its values readable and scrolls sideways instead of squeezing them.
 
 > **Screenshot to add:** the whole Gesso panel docked at its usual width, with a project open on a two-slot mesh: project buttons, Slot row, layer list with a paint, a fill and a material layer, the Active layer section, and the brush settings below.
 
@@ -42,7 +43,7 @@ The mode's panel holds, from top to bottom: the layer panel, the brush settings 
 |---|---|
 | **New Project** | Starts a new painting project for the selected mesh. Its menu offers **One Texture Set per Material Slot** (the default) and **Whole Mesh**. |
 | **Open Project** | Opens one of the mesh's projects. If the component wears a material exported from a project, that project opens at once; if the mesh has no project, a new one starts; otherwise a list lets you choose. |
-| **Save Project** | Saves the project asset, with the paint as it is now. |
+| **Save Project** | Saves the project asset, with the paint as it is now. Ctrl+S does the same while a project is open. |
 | **Export** | Exports each painted texture set's textures and material instance, unsaved. |
 
 Above the buttons, the project's name. Below them, a memory warning when the layers need more GPU memory than the budget allows.
@@ -53,7 +54,7 @@ The **Slot** row chooses the texture set strokes paint: one per material slot, o
 
 ### The layer list
 
-The layers of the selected texture set, top of the stack first. Each row has an eye to show or hide the layer, its name, its kind, and a mask indicator. Click a row to make it the active layer; double-click the name to rename it. See [Layers](layers.html).
+The layers of the selected texture set, top of the stack first. Each row has an eye to show or hide the layer, its name, a mask indicator, and its kind at the end: **(paint)**, **(fill)**, **(material)** or **(text)**. Click a row to make it the active layer; double-click the name to rename it. Selecting a layer is not a change to the project: it does not mark the project unsaved. See [Layers](layers.html).
 
 ### Layer and mask buttons
 
@@ -91,7 +92,10 @@ Folded at first. Click its title to open it. It holds:
 | `]` and `[` | Brush larger and smaller (while the brush is live). On a text layer, the text stamp wider and narrower. |
 | `}` and `{` (Shift+`]` and Shift+`[`) | Brush edge harder and softer (Falloff up and down). |
 | Ctrl + left drag on the mesh | Turn the brush (drag up and down) or change its Flow (drag left and right). On a text layer, turn the stamp. |
+| Shift + left drag on the mesh | Paint a straight line, in the direction of your first movement (see [Painting straight lines](brush.html#painting-straight-lines)). |
 | Shift+N | Add a fill layer (with the focus in the viewport). |
+| Ctrl+S | Save the painting project (while one is open), as **Save Project** does. The level is not saved then: **Save All** (Ctrl+Shift+S) saves both. With no project open, Ctrl+S saves the level as usual. Nothing is saved in the middle of a stroke. |
+| Escape | Cancel **Place on Surface**, wherever the keyboard focus is (outside a text field). |
 | Ctrl+Z and Ctrl+Y | Undo and redo strokes and layer changes. |
 
-The brush keys work with the focus in the viewport or in the panel, but not in a text field, which takes the keys itself. With no brush live, `]` and `[` change the grid snap as usual. To change the keys, open the **Settings** area at the bottom of the panel and click **Edit Brush Shortcuts** under **Brush Shortcuts**: the editor's Keyboard Shortcuts page opens, and the keys are listed under **Gesso**.
+The brush keys work with the focus in the viewport or in the panel, but not in a text field, which takes the keys itself. With no brush live, `]` and `[` change the grid snap as usual. Ctrl+S is listed as **Save Painting Project** and can be rebound in the same place. To change the keys, open the **Settings** area at the bottom of the panel and click **Edit Brush Shortcuts** under **Brush Shortcuts**: the editor's Keyboard Shortcuts page opens, and the keys are listed under **Gesso**.

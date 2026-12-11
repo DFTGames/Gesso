@@ -12,8 +12,10 @@ Gesso keeps your work in a **project**, and turns it into ordinary assets in two
 A project holds everything you paint on one mesh: its texture sets, layers, masks and settings. It is an asset in your Content Browser, named after the mesh (`GessoP_<Mesh>`, then `GessoP_<Mesh>_2` and so on), created in the **Project Folder** (`/Game/Gesso/Projects` by default; change it in the panel's **Settings** area).
 
 - **New Project** creates a project. It stays in memory until you save it.
-- **Save Project** saves it, with the paint as it is now.
+- **Save Project** saves it, with the paint as it is now. While a project is open in the mode, **Ctrl+S** saves the project too (not the level); **Save All** saves both.
+- Selecting a layer or a texture set does not count as a change, so it does not mark a saved project unsaved.
 - You can rename or move a saved project in the Content Browser; Gesso still finds it.
+- An exported material is linked only to the project that made it: a new project that takes the name of a deleted one does not adopt the deleted project's exports.
 
 A project belongs to a **mesh**, not to one actor. Every actor that uses the mesh can open it, and shows the same paint while it is open.
 
@@ -49,7 +51,7 @@ When you leave a project that has unsaved paint, or paint changed since you last
 | **Don't apply** | Leaves without applying. |
 | **Save Project** | Saves the project. Always ticked when you apply, since every apply saves the project. Unticked with Don't apply, a saved project keeps its changes in memory, unsaved. A new project is thrown away ("The painting will be discarded."). |
 
-The dialog starts on the project's last choice (To this instance only for a new project). Click **Leave** (or press Enter) to go, or **Cancel** (or press Escape) to stay. When you leave by switching modes, there is no Cancel: closing the dialog with its X keeps the project as it is, without applying or saving.
+The dialog starts on the project's last choice (To this instance only for a new project). Click **Leave** (or press Enter) to go, or **Cancel** (or press Escape) to stay. When you leave by switching modes, there is no Cancel: closing the dialog with its X, or pressing Escape, keeps the project as it is, without applying or saving.
 
 > **Screenshot to add:** the Leave Painting Project dialog with To this instance only selected and Save Project ticked and greyed.
 

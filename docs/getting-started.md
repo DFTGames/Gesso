@@ -14,7 +14,7 @@ This chapter takes you from a mesh in your level to an exported material, in a f
 
 ## 1. Enter Gesso Painting Mode
 
-Click the **Gesso** button in the Level Editor's main toolbar. You can also pick **Gesso Painting Mode** from the editor's mode selector. The mode's panel opens. With no project open, it reads "No painting project is open: select a static mesh, then use Open Project or New Project."
+Click the **Gesso** button in the Level Editor's main toolbar. You can also pick **Gesso Painting** from the editor's mode selector. The mode's panel opens. With no project open, it reads "No painting project is open: select a static mesh, then use Open Project or New Project."
 
 ## 2. Start a project
 

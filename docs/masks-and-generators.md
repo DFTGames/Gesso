@@ -36,7 +36,7 @@ Clicking the Paint effect's row also turns Paint Mask on.
 
 A mask holds up to 16 effects, and at most one Paint effect. Every change to the stack is one undo step, including deleting the Paint effect (an undo brings its paint back).
 
-> **Screenshot to add:** the Mask section of a fill layer with three effects (Paint on top, Cavity Dirt, Edge Wear), the Edge Wear row selected, and its Source, Level, Softness and Breakup parameters below.
+![The Mask section of a fill layer with three effects, Paint on top, then Cavity Dirt and Edge Wear; the Edge Wear row is selected and its Source, Edge Radius, Level, Softness and Breakup parameters show below](images/masks-and-generators-mask-section.png)
 
 ## The effects
 
@@ -90,7 +90,7 @@ The edges then read paint, then a band of primer, then bare metal at the edge it
 
 Tick **Show Mask** to see the selected layer's mask in grey in the viewport, white where the layer shows. A layer with no mask, or a disabled one, shows white. The view follows every change, including mask strokes as you paint them. The dab preview is not shown while Show Mask is on. Untick it to see the material again; the mode always starts with it off, and so does every new project.
 
-> **Screenshot to add:** a mesh in the viewport with Show Mask on, showing an Edge Wear mask in grey.
+![Show Mask ticked: a cube shows its Edge Wear mask in grey, white along the edges and black on the faces](images/masks-and-generators-show-mask.png)
 
 ## Baked maps
 

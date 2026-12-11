@@ -62,7 +62,7 @@ Tips:
 - With bombing on, dragging **Offset** slides each copy in its own turned direction while the cells stay put. That is expected.
 - On a texture that is not square, or with different U and V Tiling, a bombed normal map may light slightly off.
 
-> **Screenshot to add:** the same rock texture on a large mesh at Tiling 8, side by side: bombing off (the grid of repeats is visible) and bombing on (no visible grid).
+![The same rock texture on a large plane at Tiling 8, side by side: with Texture Bombing off the grid of repeats shows, with it on there is no visible grid](images/fill-layers-texture-bombing.png)
 
 ## Projection
 
@@ -85,7 +85,7 @@ To cancel, press Escape, click off the mesh, or click the button again. Escape c
 
 For Cylindrical, Place on Surface lays the axis along the view's up, and centres the image on the point you click: with an **Angle** below 360, the band reaches equally far round both sides of the click, whatever Angle you set then or later. A horizontal pipe clicked from an ordinary view therefore gets a vertical axis: turn the view, or the gizmo, to lay the axis along the pipe.
 
-> **Screenshot to add:** a Planar fill with a logo Shape on a curved panel, the layer selected, showing the transform gizmo and the panel's Position, Rotation and Size fields.
+![A Planar fill with a logo Shape on a cylinder, the layer selected, showing the projection's transform gizmo and the panel's Position, Rotation and Size fields](images/fill-layers-planar-logo.png)
 
 ### Projection settings
 
@@ -135,7 +135,7 @@ The **Shape Image** picker lists the grunges first, then the brush alphas.
 
 The alpha groups are listed in [The brush](brush.html#the-alpha-library).
 
-> **Screenshot to add:** the Shape Image picker open on a fill layer, with the Grunges, Surface imperfections and Patterns groups at the top.
+![The Shape Image picker open on a fill layer: the Grunges and Surface imperfections groups at the top of the list, and further down the Patterns group, followed by the brush alphas](images/fill-layers-shape-image-picker.png)
 
 ### Example: a logo on a door
 

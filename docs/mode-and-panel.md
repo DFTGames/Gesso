@@ -35,7 +35,7 @@ Gesso paints one static mesh component at a time. Instanced and spline mesh comp
 
 The mode's panel holds, from top to bottom: the layer panel, the brush settings (while the brush is live), and a folded **Settings** area. When the Mode Toolbox is narrow, the layer panel keeps its values readable and scrolls sideways instead of squeezing them.
 
-> **Screenshot to add:** the whole Gesso panel docked at its usual width, with a project open on a two-slot mesh: project buttons, Slot row, layer list with a paint, a fill and a material layer, the Active layer section, and the brush settings below.
+![The whole Gesso panel with a project open on a two-slot mesh: the project buttons, the Slot row, a layer list with a fill, a paint and a material layer, the Active layer, Mask and Texture set sections, and the brush settings below](images/mode-and-panel-whole-panel.png)
 
 ### Project buttons
 

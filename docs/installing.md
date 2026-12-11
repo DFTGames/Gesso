@@ -38,7 +38,7 @@ If the editor says the Gesso modules are missing or were built with a different 
 
 When Gesso is loaded, a **Gesso** button appears in the Level Editor's main toolbar.
 
-> **Screenshot to add:** the Level Editor's main toolbar with the Gesso button highlighted.
+![The Level Editor's main toolbar with the Gesso button highlighted and its tool tip, "Open or close Gesso Painting Mode."](images/installing-toolbar-gesso-button.png)
 
 ## What Gesso adds to your project
 

@@ -15,7 +15,7 @@ Over the mesh, the brush shows two circles: the outer one is the brush's size, t
 
 While the brush is live, the hover also shows the **exact dab a click would paint** (a dab is one stamp of the brush along a stroke), through the whole layer stack, with its blend modes and masks. The preview is never saved, exported or undone. It goes away when the cursor leaves the mesh or the viewport, and after a click until you really move the cursor again: with the mouse still after a stroke, it stays away, so you can look at what you painted. With Tessellation on and Height painting, the preview hides while the cursor moves and comes back a moment after it rests.
 
-> **Screenshot to add:** the brush hovering over a mesh with the Wear / Scratches alpha at an angle: the two circles, the alpha's outline, and the dab preview showing the scratches before the click.
+![The brush over a painted cylinder with the Scratches alpha turned 35 degrees: the brush circle, the alpha's outline and the dab preview showing the scratches before the click](images/brush-hover-preview.png)
 
 ## Brush
 
@@ -45,7 +45,7 @@ Hold **Shift** when you press, then drag: the stroke takes its direction from yo
 
 Substance 3D Painter also paints straight lines with Shift, though there a Shift click joins the last stroke's end to the click.
 
-> **Screenshot to add:** a straight Shift + drag stroke painted diagonally across a curved panel, the line following the surface, with the brush circles at its end.
+![A straight Shift + drag stroke painted diagonally across a cylinder, bending round its curve, with the brush circles at its end](images/brush-straight-line.png)
 
 ## Channels
 
@@ -100,13 +100,13 @@ The **Hard surface** alphas are height profiles (white is high), made for the He
 
 Rivet, Screw Slotted, Screw Cross, Hex Bolt, Vent Slots and Panel Seam used to be in Details. A brush or a fill Shape saved with one of them still finds it in Hard surface.
 
-> **Screenshot to add:** the alpha picker open on the Hard surface group, and a metal panel beside it with rivets, a hatch outline, a vent and a weld bead stamped into its Height.
+![The alpha picker open on the Hard surface group, beside a metal panel with rivets, an access hatch, vent slots and a weld bead stamped into its Height](images/brush-hard-surface-stamps.png)
 
 The library also holds 27 tiling **grunges**, **surface imperfections** and **patterns** for fill layers' Shapes (see [Fill layers](fill-layers.html#shapes)). They are not offered to the brush.
 
 The library's images are not added to your project: nothing appears in the Content Browser. Where each public-domain image comes from is listed in `Alphas/LICENCES.md` in the plugin's folder.
 
-> **Screenshot to add:** the brush's alpha picker open, showing the Basic shapes and Wear groups as thumbnails, with the current alpha highlighted.
+![The brush's alpha picker open on the Basic shapes and Wear groups, with the current alpha, Scratches, highlighted](images/brush-alpha-picker.png)
 
 ## Turning the brush and changing Flow with Ctrl + left drag
 

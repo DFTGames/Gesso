@@ -29,7 +29,7 @@ Select the mesh and click **Open Project**:
 
 With a project already open, Open Project always shows the list, so you can switch to another project of the mesh.
 
-> **Screenshot to add:** the Open Painting Project window listing two projects of one mesh with their last save times, and New Project at the bottom.
+![The Open Painting Project window listing two projects of one mesh with their last save times, and New Project last](images/saving-and-exporting-open-project.png)
 
 ### Different paint on two copies of one mesh
 
@@ -53,7 +53,7 @@ When you leave a project that has unsaved paint, or paint changed since you last
 
 The dialog starts on the project's last choice (To this instance only for a new project). Click **Leave** (or press Enter) to go, or **Cancel** (or press Escape) to stay. When you leave by switching modes, there is no Cancel: closing the dialog with its X, or pressing Escape, keeps the project as it is, without applying or saving.
 
-> **Screenshot to add:** the Leave Painting Project dialog with To this instance only selected and Save Project ticked and greyed.
+![The Leave Painting Project dialog with To this instance only selected and Save Project ticked and greyed](images/saving-and-exporting-leave-dialog.png)
 
 An apply exports and saves the textures and the material instance, saves the project, and assigns the material. One Ctrl+Z after leaving removes the assignment (the exported assets and the project stay).
 

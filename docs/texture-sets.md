@@ -31,7 +31,7 @@ The UV Channel can change only before the project has content: the first stroke,
 
 Painting on a lightmap channel does not stop you using ready-made maps made for channel 0: a fill layer's **Texture UVs** picks the channel its textures are sampled at (see [Fill layers](fill-layers.html#texture-uvs)).
 
-> **Screenshot to add:** the Slot row with the UV Channel choice open on a mesh whose channel 0 overlaps, showing "0" and "1 (generated)" and the overlap note below.
+![The Slot row with the UV Channel choice open on a mesh whose channel 0 overlaps, offering "0" and "1 (generated)", above the overlap note](images/texture-sets-uv-channel-choice.png)
 
 ## Resolution
 
@@ -66,7 +66,7 @@ The displacement shows whenever Tessellation is ticked, while you paint too. The
 
 When you apply or export, the material instance carries Tessellation with the same Magnitude and Centre, and displaces as the preview did.
 
-> **Screenshot to add:** a Nanite rock with Tessellation on and a raised Height stroke, with the Texture set section showing Tessellation, Magnitude and Centre.
+![A raised Height stroke displacing a Nanite cube with Tessellation on, and the Texture set section showing Tessellation, Magnitude and Centre](images/texture-sets-tessellation.png)
 
 ### When the surface does not move
 

@@ -25,7 +25,7 @@ Gesso creates a project named after the mesh (for example `GessoP_SM_Crate`) and
 
 Each material slot gets a texture set. If a slot already has a material (other than the engine's default material), its texture set starts with a **material layer** showing that material, with an empty paint layer above it. The paint layer is selected, so the brush is live at once: move the cursor over the mesh and you see the brush.
 
-> **Screenshot to add:** the Gesso panel right after New Project on a mesh with one material: the project name, the Slot row, the layer list with a paint layer selected above a material layer, and the brush circles over the mesh in the viewport.
+![The Gesso panel right after New Project on a rock with one material: the project name, the Slot row, a paint layer selected above the rock's material layer, and the brush circles over the rock](images/getting-started-new-project.png)
 
 ## 3. Paint a stroke
 

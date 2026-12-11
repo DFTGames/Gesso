@@ -36,7 +36,7 @@ Each of these, selection aside, is one undo step (Ctrl+Z, Ctrl+Y).
 - **M** means the layer has a mask; **M (off)** that the mask is disabled; **M (inverted)** that it is inverted.
 - Fill and text layers show a line under the name when something does not work as set, for example "Base Colour: it has been deleted; it fills with its flat value.", or a note in the subdued text colour when they do something you might not expect.
 
-> **Screenshot to add:** the layer list with a paint layer, a fill layer, a text layer and a material layer in the "waiting" state, the fill layer selected and showing "M" for its mask.
+![The layer list: a material layer marked "waiting" (it reads the baked maps, still baking), a text layer, the selected fill layer with M for its mask, a paint layer and the mesh's own material layer](images/layers-layer-list.png)
 
 ## Layer opacity, blend modes and channel opacity
 
@@ -61,7 +61,7 @@ A new layer starts with **Base Colour**, **Normal**, **Roughness** and **Metalli
 
 A material layer offers five channels: it renders no Height and no Ambient Occlusion.
 
-> **Screenshot to add:** the Active layer section of a paint layer: Layer opacity, the channel strip with Base Colour, Normal, Roughness, Metallic and Height on, and the blend mode and opacity rows below it.
+![The Active layer section of a paint layer: Layer opacity, the channel strip with Base Colour, Normal, Roughness, Metallic and Height on, and a blend mode and opacity row for each of those channels](images/layers-active-layer.png)
 
 ## Paint layers
 

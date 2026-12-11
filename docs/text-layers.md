@@ -19,7 +19,7 @@ A text layer puts text on the mesh: a serial number stamped on a plate, a label 
 
 Placing is one undo step ("Place Text"). Resizing and turning the stamp before the click are not undo steps: they only shape the next stamp.
 
-> **Screenshot to add:** a text layer selected, the cursor over a metal plate, showing the rectangle outline and the preview of the text "SN 0042-17" before the click.
+![A text layer selected and the cursor over a metal plate: the rectangle outline and the preview of the engraved text "SN 0042-17" before the click](images/text-layers-stamp-preview.png)
 
 ### Moving placed text
 
@@ -68,7 +68,7 @@ With Wrap:
 
 Switching a placed text between Flat and Wrap keeps it where it is. Switching to Wrap sets the Radius to an estimate from the mesh.
 
-> **Screenshot to add:** a short word wrapped round a ring with Placement set to Wrap, and the Radius field in the panel.
+![The word "AURUM" wrapped round a ring with Placement set to Wrap, and the estimated Radius in the panel](images/text-layers-wrap-ring.png)
 
 ## Example: a serial number engraved on a plate
 

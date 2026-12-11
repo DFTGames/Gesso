@@ -23,7 +23,7 @@ While the brush is live, the hover also shows the **exact dab a click would pain
 |---|---|---|
 | **Size** | The brush size, relative to the mesh. | 0.25 |
 | **Strength** | How strong the brush is, from 0 to 1. Overlapping dabs build up to this strength. | 1 |
-| **Falloff** | How hard the edge of the round brush is, from 0 to 1: higher values give a harder edge and a larger inner circle. It applies only with Alpha **None**: while an image alpha is in effect the row is greyed (its tool tip says why), since the alpha's own greys are its falloff, as in Substance 3D Painter. | 0.5 |
+| **Falloff** | How hard the edge of the round brush is, from 0 to 1: higher values give a harder edge and a larger inner circle. It applies only with Alpha **None**: while an image alpha is in effect the row is greyed (its tool tip says why), since the alpha's own greys are its falloff. | 0.5 |
 | **Specify Radius** and **Radius** | In the section's advanced options: tick Specify Radius to set an exact radius in world units instead of Size. | Off |
 
 ## Stroke
@@ -43,7 +43,7 @@ Hold **Shift** when you press, then drag: the stroke takes its direction from yo
 - With **Fixed Angle** ticked in the Stroke settings, every drag keeps to that angle from the start, Shift or not.
 - The mask brush follows the same rules. Ctrl + left drag still turns the brush and changes Flow (it starts no line), and a text layer's stamp, placed by a click, is not affected.
 
-Substance 3D Painter also paints straight lines with Shift, though there a Shift click joins the last stroke's end to the click.
+Some standalone texturing tools also paint straight lines with Shift, joining the last stroke's end to the click; in Gesso the line follows the direction of your drag.
 
 ![A straight Shift + drag stroke painted diagonally across a cylinder, bending round its curve, with the brush circles at its end](images/brush-straight-line.png)
 
@@ -84,7 +84,7 @@ A texture alpha can be at most 2048 x 2048. A larger one is refused with a warni
 
 ### The alpha library
 
-The library ships with Gesso: 74 alphas for the brush, in seven groups, as in Substance 3D Painter. Most are drawn by Gesso; the rest come from ambientCG, whose images are public domain (CC0). Most images are 512 x 512; the larger hard surface stamps (vents, grilles, panel seams, the hatch, hinge, handle, weld bead and knurled patch) are 1024 x 1024.
+The library ships with Gesso: 74 alphas for the brush, in seven groups, as in standalone texturing tools. Most are drawn by Gesso; the rest come from ambientCG, whose images are public domain (CC0). Most images are 512 x 512; the larger hard surface stamps (vents, grilles, panel seams, the hatch, hinge, handle, weld bead and knurled patch) are 1024 x 1024.
 
 | Group | Alphas |
 |---|---|
@@ -110,7 +110,7 @@ The library's images are not added to your project: nothing appears in the Conte
 
 ## Turning the brush and changing Flow with Ctrl + left drag
 
-As in Substance 3D Painter, hold Ctrl and drag with the left mouse button on the painted mesh:
+As in standalone texturing tools, hold Ctrl and drag with the left mouse button on the painted mesh:
 
 - **Up and down** turns the alpha, 1 degree per pixel (up is counter-clockwise on screen).
 - **Left and right** changes **Flow**, 0.005 per pixel.

@@ -124,7 +124,7 @@ Switching the Shape to None or Texture and back keeps the last library pick.
 
 The **Shape Image** picker lists the grunges first, then the brush alphas.
 
-- **Grunges**, **surface imperfections** and **patterns** are seamless and made to tile, as in Substance 3D Painter. Use them under UV, or under Planar with **Repeat** on, to break up a whole surface: dirt, rust, dust, a weave.
+- **Grunges**, **surface imperfections** and **patterns** are seamless and made to tile, as in standalone texturing tools. Use them under UV, or under Planar with **Repeat** on, to break up a whole surface: dirt, rust, dust, a weave.
 - **Alphas** are single shapes with an empty margin. Use them under Planar with **Repeat** off, as a decal: one star, one splatter, one rivet.
 
 | Group | Images |

@@ -5,7 +5,7 @@ nav_order: 10
 
 # Masks and generators
 
-A mask decides where a layer shows: white shows the layer, black hides it. In Gesso a mask is a **background** value with a **stack of effects** on top: a painted effect, and generators that follow the mesh's shape, such as wear on the edges or dirt in the cavities. This is the same idea as smart masks in Substance 3D Painter.
+A mask decides where a layer shows: white shows the layer, black hides it. In Gesso a mask is a **background** value with a **stack of effects** on top: a painted effect, and generators that follow the mesh's shape, such as wear on the edges or dirt in the cavities. This is the same idea as smart masks in standalone texturing tools.
 
 ## Giving a layer a mask
 
@@ -74,7 +74,7 @@ A layer's mask decides where that layer covers the layers below, so wear that sh
 4. Tick the Edge Wear row's **Invert**. The effect is white on the edges, so inverted it takes the paint off there and the metal shows through.
 5. Lower **Level** to wear more paint away, raise it to wear less; use **Softness** and **Breakup** to roughen the border.
 
-There are two other ways to get the same result: leave the effect as it is and tick **Invert Mask**, or put the metal on top instead, with an Edge Wear mask that is not inverted, so the metal shows only on the edges. Substance 3D Painter's edge wear generators work the same way: on a layer above the paint, as they are; on the paint itself, inverted.
+There are two other ways to get the same result: leave the effect as it is and tick **Invert Mask**, or put the metal on top instead, with an Edge Wear mask that is not inverted, so the metal shows only on the edges. Edge wear generators in standalone texturing tools work the same way: on a layer above the paint, as they are; on the paint itself, inverted.
 
 #### With a coat of primer
 

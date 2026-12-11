@@ -9,7 +9,7 @@ Gesso is an Unreal Engine editor plugin for painting layered PBR textures direct
 
 ## Who it is for
 
-Gesso is for texture artists and level artists who want to texture a mesh inside Unreal Engine, without a round trip to an external painting tool. If you know layer-based texturing tools such as Substance 3D Painter, many ideas will feel familiar: layers with masks, fill layers, smart masks driven by baked maps, alphas and grunges.
+Gesso is for texture artists and level artists who want to texture a mesh inside Unreal Engine, without a round trip to an external painting tool. If you know standalone layer-based texturing tools, many ideas will feel familiar: layers with masks, fill layers, smart masks driven by baked maps, alphas and grunges.
 
 ## Status
 

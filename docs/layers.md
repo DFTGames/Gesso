@@ -20,7 +20,7 @@ Every new layer goes on top of the stack and becomes the active layer.
 
 ## Managing layers
 
-- **Select** a layer by clicking its row. Strokes, fills and settings apply to the active layer, which is highlighted. Selecting is not a change: it is not an undo step and does not mark the project unsaved, as in Substance 3D Painter.
+- **Select** a layer by clicking its row. Strokes, fills and settings apply to the active layer, which is highlighted. Selecting is not a change: it is not an undo step and does not mark the project unsaved, as in standalone texturing tools.
 - **Rename** a layer by double-clicking its name, typing, and pressing Enter (or clicking elsewhere). Escape keeps the old name.
 - **Show or hide** a layer with the eye at the start of its row. A hidden layer adds nothing to the result or the export.
 - **Duplicate** copies the active layer, paint and mask included, just above it.

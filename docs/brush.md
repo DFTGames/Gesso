@@ -33,6 +33,7 @@ While the brush is live, the hover also shows the **exact dab a click would pain
 | **Flow** | How much each dab adds, from 0 to 1. Overlapping dabs build up to the brush strength. | 1 |
 | **Spacing** | The distance between dabs, as a fraction of the brush diameter, from 0.02 to 1. | 0.15 |
 | **Fixed Angle** | A tick box and an angle (0 to 360 degrees) in one row. While ticked, every drag paints a straight line at that angle on screen, through the point you press: see [Straight lines](#painting-straight-lines). The angle is counter-clockwise from the screen's right, as the alpha's Angle turns: 0 runs across the screen, 90 up it. | Off, 0 |
+| **Fill Angle** | How far a face may turn from the clicked one and still be filled by a planar fill (Ctrl + Alt + click), from 0 to 45 degrees: see [Filling a flat face](#filling-a-flat-face). | 1 |
 
 ## Painting straight lines
 
@@ -62,6 +63,19 @@ A Shift click paints a single dab, as a plain click does, when there is nothing 
 - the last stroke's end is now off screen or hidden.
 
 The mask brush joins the same way. With Ctrl held as well, the press turns the brush and changes Flow as usual (no join), and on a text layer a Shift click places the text, as a plain click does.
+
+## Filling a flat face
+
+While the brush is live (a paint layer selected, or any layer with **Paint Mask** ticked; not a text layer, whose stamp is placed by a plain click), hold **Ctrl** and **Alt** and click on the mesh to fill the face under the cursor and every touching face that lies in the same plane, in one go. A flat panel made of many triangles fills as one, with crisp edges where the surface turns: handy for panels, plates, trims and flat decals.
+
+- **Which faces.** The fill spreads across shared edges to every face within the **Fill Angle** (Stroke settings, 1 degree by default) of the face you clicked. Each face is compared with the clicked one, so the fill never creeps round a curve; raise the angle to take in slightly bent panels. It crosses UV seams and hard edges, and stops at faces of another texture set.
+- **What it paints.** What a stroke would paint there: the layer's channels that are switched on, with the brush's values and textures, or the mask with **Paint Mask** ticked (**Erase** included). The whole face fills, hidden parts too: the brush's **Strength** applies, but its Falloff, Flow and alpha do not.
+- **Undo.** Each fill is one undo step, **Planar Fill**.
+- **Shared texels.** Where two faces share the same UVs (overlapping or mirrored islands), filling one paints the other too, as with the brush.
+
+While Ctrl and Alt are held, the dab preview is hidden. A Shift click after a fill paints a single dab rather than joining a stroke made before it.
+
+Use the left Alt key. AltGr does not fill, so typing `[` and `]` with AltGr still changes the brush size.
 
 ## Channels
 

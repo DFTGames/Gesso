@@ -96,6 +96,7 @@ Gesso's dialogs (Leave Painting Project, Open Painting Project, Add Material Lay
 | `]` and `[` | Brush larger and smaller (while the brush is live). On a text layer, the text stamp wider and narrower. |
 | `}` and `{` (Shift+`]` and Shift+`[`) | Brush edge harder and softer (Falloff up and down). |
 | Ctrl + left drag on the mesh | Turn the brush (drag up and down) or change its Flow (drag left and right). On a text layer, turn the stamp. |
+| Ctrl + Alt + left click on the mesh | Fill the clicked face and every touching face in the same plane (see [Filling a flat face](brush.html#filling-a-flat-face)). |
 | Shift + left drag on the mesh | Paint a straight line, in the direction of your first movement (see [Painting straight lines](brush.html#painting-straight-lines)). |
 | Shift + left click on the mesh | Paint a straight stroke from the last stroke's end to the click (see [Joining to the last stroke](brush.html#joining-to-the-last-stroke)). |
 | Shift+N | Add a fill layer (with the focus in the viewport). |

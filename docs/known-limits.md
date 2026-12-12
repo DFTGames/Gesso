@@ -45,6 +45,7 @@ This page lists what Gesso 1.0 does not do yet, or does in a way you might not e
 - **Place on Surface** lays a Cylindrical axis along the view's up, not along the part.
 - A bombed normal map on a texture that is not square, or with different U and V Tiling, may light slightly off.
 - Wrap text longer than once round the part is scaled down to fit.
+- Wrap text follows the surface where you click. Click on a ring's widest line: a click well above or below it tilts the text, and on an uneven ring the line can bow slightly round the part.
 
 ## Performance
 

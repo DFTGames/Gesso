@@ -101,11 +101,13 @@ The **Baked Maps** row in the Texture set section shows the state:
 | Status | Meaning |
 |---|---|
 | **Not baked** | Nothing has needed the maps yet. |
+| **Loading baked maps** | Reading maps baked before from the cache. After an editor restart this can take a few seconds. While older maps are held, it reads **Out of date, loading**. |
 | **Baking (NN%)** | Baking, with a progress bar. The editor stays responsive. |
 | **Baked at** *size* | Ready. |
 | **Out of date, rebaking** | A bake setting changed. The old maps keep driving the masks until the new ones land. |
 | **Bake cancelled** | You pressed Cancel. Masks keep using the maps held, if any. |
 | **Bake failed:** *reason* | Shown in the warning colour. Press Bake to try again. |
+| **Cannot paint:** *reason* | The texture set cannot be painted, for example because its slot has no UVs inside 0 to 1. Shown in the warning colour; **+ Mask** and **Bake** are greyed out, and so are the entries of the **Add Mask Effect** menu; their tool tips give the reason. |
 
 **Bake** bakes the maps again now, without looking in the cache (not undoable). **Cancel** stops a bake.
 

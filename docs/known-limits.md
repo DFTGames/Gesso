@@ -16,7 +16,7 @@ This page lists what Gesso 1.0 does not do yet, or does in a way you might not e
 ## Meshes and UVs
 
 - Only **static mesh components** can be painted, one at a time. Instanced and spline mesh components, and skeletal meshes, cannot.
-- Where UVs **overlap**, paint appears in every overlapping place. Choose a UV channel without overlap (see [The UV channel](texture-sets.html#the-uv-channel)).
+- Where UVs **overlap**, paint appears in every overlapping place, whichever of them you paint on. A texture stamp, or a Normal value, on overlapping UVs follows one of those places, so it may not line up with the face you painted. Choose a UV channel without overlap (see [The UV channel](texture-sets.html#the-uv-channel)).
 - UVs outside 0 to 1 cannot be painted there; Gesso tells you how much of the mesh that affects.
 - Starting a session on a **very large mesh** (over a million triangles) is slow, and Gesso says so.
 - Meshes over 4 million triangles cannot be painted, nor can meshes without source data (cooked or stripped assets).

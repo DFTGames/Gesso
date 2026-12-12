@@ -42,6 +42,8 @@ Each of these, selection aside, is one undo step (Ctrl+Z, Ctrl+Y).
 
 At the top of the **Active layer** section, **Layer opacity** fades the whole layer.
 
+Each row in the layer list also has its own opacity box, so you can fade any layer without selecting it: type a value or drag. Each change is one undo step.
+
 Below the channel strip, each channel the layer changes has its own row with:
 
 - a **blend mode**: how the layer combines with what is below it in this channel;

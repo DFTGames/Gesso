@@ -114,7 +114,7 @@ A texture alpha can be at most 2048 x 2048. A larger one is refused with a warni
 
 ### The alpha library
 
-The library ships with Gesso: 84 alphas for the brush, in seven groups, as in standalone texturing tools. Most are drawn by Gesso; the rest come from ambientCG, whose images are public domain (CC0). Most images are 512 x 512; the larger hard surface stamps (vents, grilles, panel seams, the hatch, hinge, handle, weld bead and knurled patch) are 1024 x 1024.
+The library ships with Gesso: 88 alphas for the brush, in seven groups, as in standalone texturing tools. Most are drawn by Gesso; the rest come from ambientCG, whose images are public domain (CC0). Most images are 512 x 512; the larger hard surface stamps (vents, grilles, panel seams, the hatches, panels, label plate, hinge, handle, weld bead and knurled patch) are 1024 x 1024.
 
 | Group | Alphas |
 |---|---|
@@ -123,10 +123,10 @@ The library ships with Gesso: 84 alphas for the brush, in seven groups, as in st
 | **Dirt and grime** | Grunge, Grunge Coarse, Stains, Drips, Leaks, Splatter, Spray, Dust, Leak 1 to 6, Leak Streaks 1 and 2, Rust Streak, Ring Stain 1 to 6, Smear |
 | **Natural** | Cracks, Rust Spots, Lichen, Pitting |
 | **Details** | Stitching |
-| **Hard surface** | Rivet, Rivet Domed, Rivet Flat, Rivet Countersunk, Screw Slotted, Screw Cross, Screw Cross PZ, Screw Star, Screw Hex Socket, Hex Bolt, Bolt With Washer, Hex Nut, Washer, Vent Slots, Louvres, Round Grille, Honeycomb Vent, Perforated Hole, Panel Seam, Panel Corner Seam, Access Hatch, Hinge, Recessed Handle, Weld Bead, Knurled Patch, Cap |
+| **Hard surface** | Rivet, Rivet Domed, Rivet Flat, Rivet Countersunk, Screw Slotted, Screw Cross, Screw Cross PZ, Screw Star, Screw Hex Socket, Hex Bolt, Bolt With Washer, Hex Nut, Washer, Vent Slots, Louvres, Round Grille, Honeycomb Vent, Perforated Hole, Panel Seam, Panel Corner Seam, Access Hatch, Access Hatch Wide, Panel Wide, Vent Wide, Label Plate, Hinge, Recessed Handle, Weld Bead, Knurled Patch, Cap |
 | **Height brushes** | Wrinkles 1 to 4 |
 
-The **Hard surface** alphas are height profiles (white is high), made for the Height channel: paint Height with a positive value to raise a rivet, a bolt head or a weld bead, with a negative value to engrave a seam, a hatch outline or vent slots. The **Height brushes** are height stamps too: paint Height with them to press wrinkles into a surface. The **Leak** and **Leak Streaks** alphas are single drips (a stain with one run of liquid from it, or a few thin runs), for a leak stamped below a rivet or a seam.
+The **Hard surface** alphas are height profiles (white is high), made for the Height channel: paint Height with a positive value to raise a rivet, a bolt head or a weld bead, with a negative value to engrave a seam, a hatch outline or vent slots. The **Height brushes** are height stamps too: paint Height with them to press wrinkles into a surface. The **Leak** and **Leak Streaks** alphas are single drips (a stain with one run of liquid from it, or a few thin runs), for a leak stamped below a rivet or a seam. The wide stamps (Access Hatch Wide, Panel Wide, Vent Wide, Label Plate) are 2:1 or 3:2 for faces a square stamp does not fit; set the brush's **Angle** to 90 for a tall one, and the Label Plate leaves room for a Text layer on top.
 
 Rivet, Screw Slotted, Screw Cross, Hex Bolt, Vent Slots and Panel Seam used to be in Details. A brush or a fill Shape saved with one of them still finds it in Hard surface.
 

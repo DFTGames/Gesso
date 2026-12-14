@@ -5,11 +5,11 @@ nav_order: 12
 
 # Known limits and reporting bugs
 
-This page lists what Gesso 1.0 does not do yet, or does in a way you might not expect.
+This page lists what Gesso does not do yet, or does in a way you might not expect.
 
 ## Platform
 
-- Gesso 1.0 runs on **Unreal Engine 5.9 and 5.8, Windows 64-bit** only. It is developed and tested mainly on 5.9; the 5.8 version is built from the same code and has every feature.
+- Gesso runs on **Unreal Engine 5.9 and 5.8, Windows 64-bit** only. It is developed and tested mainly on 5.9; the 5.8 version is built from the same code and has every feature.
 - It is tested in projects with Substrate on. Other renderer set-ups may work but have not been tested.
 - Do not open one project in two engine versions: assets saved by a newer engine cannot be read by an older one.
 

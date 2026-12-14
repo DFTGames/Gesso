@@ -26,7 +26,7 @@ Enable it in each project you want to paint in.
 
 ## Installing from a ZIP
 
-If you downloaded Gesso as a ZIP, install it in one project as a project plugin. Each engine version has its own ZIP (for example `Gesso-1.0-UE5.9-Win64.zip`): use the one for your engine.
+If you downloaded Gesso as a ZIP, install it in one project as a project plugin. Each engine version has its own ZIP (for example `Gesso-1.0.1-UE5.9-Win64.zip`): use the one for your engine.
 
 1. Close the Unreal Editor.
 2. Copy the `Gesso` folder from the ZIP into a `Plugins` folder beside your project's `.uproject` file (create the folder if there is none), so that you have `Plugins/Gesso/Gesso.uplugin`.

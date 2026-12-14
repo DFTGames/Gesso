@@ -15,12 +15,9 @@ Gesso is for texture artists and level artists who want to texture a mesh inside
 
 Gesso 1.0.1 is the current release, for **Unreal Engine 5.9 and 5.8 on Windows 64-bit**. Please [report anything that goes wrong](known-limits.html#reporting-a-bug).
 
-### What's new in 1.0.1
+### Version history
 
-- Four rectangular **Hard surface** stamps: Access Hatch Wide, Panel Wide, Vent Wide and Label Plate (see [The alpha library](brush.html#the-alpha-library)).
-- **Height to Normal** follows sharp edges smoothly: a stamped hatch's rim no longer shows a stepped highlight where it runs across the texture at an angle. Very fine detail, one texel wide, reads slightly softer than in 1.0.
-- Over displaced relief, the brush ring faces the way the paint goes on, instead of standing on its side over steep bumps.
-- The **Rust Streak** alpha is denser, so one stamp reads as a rust run.
+- **1.0.1** (December 2026): the first release on Fab, for Unreal Engine 5.9 and 5.8.
 
 Gesso is made for Unreal Engine today. Versions for Unity and Godot are planned: see the [roadmap](https://github.com/orgs/DFTGames/projects/3/views/2).
 

@@ -85,18 +85,24 @@ A material layer renders an Unreal Material or Material Instance onto the mesh, 
 ### Adding a material layer
 
 1. Click **+ Material**.
-2. In the **Add Material Layer** dialog, choose a Material or Material Instance. The dialog starts at the slot's own material.
+2. In the **Add Material Layer** dialog, choose a Material or Material Instance. The dialog starts at the slot's own material. It does not block the editor, so you can browse the Content Browser while it is open.
 3. Click **OK**.
 
 The layer appears on top of the stack. It shows **waiting** until its shaders and textures are ready, then the material.
 
 When you start a **New Project** on a mesh whose slots already have materials, each texture set starts with a material layer of its slot's material, under the empty paint layer. A slot on one of the engine's placeholder materials (WorldGridMaterial or DefaultMaterial) gets no material layer; you can still add either with **+ Material** if you want it. Such a starting layer does not count as paint: if you leave without changing anything, Gesso asks nothing and leaves the slot's material alone. Once you change the texture set, it becomes a normal layer.
 
-### Parameters
+### Tiling, Offset and Texture Bombing
 
-The layer's **Parameters** list shows the material's parameters, grouped as in the material. Edit a scalar, a colour, a vector, a texture or a static switch, and the layer renders again. Each edit is one undo step. The arrow beside a changed parameter follows the source material's value again. Some parameter types are shown read-only.
+Material layers take **Tiling** and **Offset**, which repeat and shift the texture coordinates the material sees, and **Texture Bombing**, with the same settings as on a [fill layer](fill-layers.html#texture-bombing), to hide the repeats of the material's textures. The material is rendered once for each bombing copy, with its normals turned to match, so a bombed layer takes about three times as long to render. The first time you bomb a material, the layer shows **waiting** for a moment while its bombed version compiles.
 
-Material layers also take **Tiling** and **Offset**, which repeat and shift the texture coordinates the material sees. A material that makes its own coordinates (world position, triplanar, screen space) does not tile.
+A material that makes its own coordinates (world position, triplanar, screen space) is neither tiled nor bombed.
+
+These sliders update the viewport while you drag, and the whole drag is one undo step.
+
+### Material parameters
+
+After the layer's own settings, the collapsible **Material parameters** section lists the material's parameters, grouped as in the material. Edit a scalar, a colour, a vector, a texture or a static switch, and the layer renders again when you let go. Each edit is one undo step. The arrow beside a changed parameter follows the source material's value again. Some parameter types are shown read-only.
 
 ### Keeping in step with the source
 

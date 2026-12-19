@@ -13,10 +13,11 @@ Gesso is for texture artists and level artists who want to texture a mesh inside
 
 ## Status
 
-Gesso 1.0.1 is the current release, for **Unreal Engine 5.9 and 5.8 on Windows 64-bit**. Please [report anything that goes wrong](known-limits.html#reporting-a-bug).
+Gesso 1.1.0 is the current release, for **Unreal Engine 5.9 and 5.8 on Windows 64-bit**. Please [report anything that goes wrong](known-limits.html#reporting-a-bug).
 
 ### Version history
 
+- **1.1.0** (December 2026): texture bombing on [material layers](layers.html#material-layers); a material layer's own sliders update the viewport while you drag; its material's parameters in a collapsible section after Gesso's settings; the Add Material Layer and Missing Source Materials dialogs no longer block the editor; a "Please wait" window while the mode or a project starts; fixes for the colour picker's eyedropper, undo with the brush's colour picker open, and values typed into a material parameter.
 - **1.0.1** (December 2026): the first release on Fab, for Unreal Engine 5.9 and 5.8.
 
 Gesso is made for Unreal Engine today. Versions for Unity and Godot are planned: see the [roadmap](https://github.com/orgs/DFTGames/projects/3/views/2).
@@ -26,6 +27,7 @@ Gesso is made for Unreal Engine today. Versions for Unity and Godot are planned:
 - Paint, fill, material and text layers, each with its own mask, blend modes and opacity, over seven channels: Base Colour, Normal, Roughness, Metallic, Height, Ambient Occlusion and Emissive.
 - A brush with alphas from a built-in library (hard surface height stamps included), any texture as an alpha or a stamp, straight lines with Shift (dragged, or joined to the last stroke with a click) or at a fixed angle, and an exact preview of the next dab (one stamp of the brush) before you click.
 - Fill layers with texture tiling, texture bombing to hide repeats, Planar and Cylindrical projection, and Shapes from a library of tiling grunges and patterns.
+- Material layers that bring an existing Unreal material into the project, with tiling and texture bombing too.
 - Text placed on the mesh by clicking, flat or wrapped round a curved surface, and editable afterwards.
 - Baked Ambient Occlusion, Curvature, Edges and Thickness, driving generator masks such as edge wear and cavity dirt.
 - Live Nanite displacement from the Height channel while you paint.

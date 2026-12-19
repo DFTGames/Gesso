@@ -35,7 +35,9 @@ This page lists what Gesso does not do yet, or does in a way you might not expec
 - Masked and translucent materials render as opaque.
 - Materials that use the camera (Camera Vector, Fresnel, Screen Position) look different from the viewport.
 - A material that uses world position keeps the look it had when rendered after you move the actor, until you click **Refresh**.
-- A material that makes its own coordinates (world position, triplanar, screen space) does not follow the layer's Tiling and Offset.
+- A material that makes its own coordinates (world position, triplanar, screen space) does not follow the layer's Tiling, Offset and Texture Bombing.
+- A bombed material layer takes about three times as long to render, and the first time a material is bombed it waits while its bombed version compiles.
+- The material's own parameters render when you let go of their sliders, not while you drag.
 - A material reading the baked maps only inside a Material Layer asset is not detected, and sees neutral values.
 - In a project using Substrate's adaptive GBuffer format (`r.Substrate.ProjectGBufferFormat=1`), material layers can come out darker than the source material.
 

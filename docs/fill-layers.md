@@ -45,7 +45,7 @@ Texture UVs is not offered under Planar or Cylindrical projection, which do not 
 
 ## Texture bombing
 
-Large tiled surfaces show their repeats as a grid. **Texture Bombing** breaks that up: each texel blends three randomly turned and shifted copies of the layer's textures, laid on a hexagonal grid. Every channel of the layer breaks up alike, so a stone in the colour is the same stone in the normal and the roughness. Channels on Flat or Baked AO are not bombed.
+Large tiled surfaces show their repeats as a grid. **Texture Bombing** breaks that up: each texel blends three randomly turned and shifted copies of the layer's textures, laid on a hexagonal grid. Every channel of the layer breaks up alike, so a stone in the colour is the same stone in the normal and the roughness. Channels on Flat or Baked AO are not bombed. [Material layers](layers.html#tiling-offset-and-texture-bombing) take the same settings.
 
 | Setting | What it does | Range | Default |
 |---|---|---|---|

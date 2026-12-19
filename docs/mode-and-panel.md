@@ -87,7 +87,7 @@ Folded at first. Click its title to open it. It holds:
 
 ## Dialogs and pickers
 
-Gesso's dialogs (Leave Painting Project, Open Painting Project, Add Material Layer and Missing Source Materials) open in the upper third of the editor window, centred across it. The colour picker and the alpha and Shape Image pickers stay inside the editor window: near its bottom or right edge they open upwards or move so that they fit. (With the panel in a floating window of its own, the alpha pickers keep to the screen instead.)
+Gesso's dialogs (Leave Painting Project, Open Painting Project, Add Material Layer and Missing Source Materials) open in the upper third of the editor window, centred across it. Add Material Layer and Missing Source Materials do not block the editor, so the Content Browser stays usable while they are open. While the mode starts, or a project opens or is created, a **Please wait** window shows until Gesso is ready. The colour picker and the alpha and Shape Image pickers stay inside the editor window: near its bottom or right edge they open upwards or move so that they fit. (With the panel in a floating window of its own, the alpha pickers keep to the screen instead.)
 
 ## Keyboard shortcuts
 
